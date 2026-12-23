@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+# Project conventions
+
+- Use TanStack Start and the existing file-based router for this website; preserve server rendering and the platform deployment pipeline.
+- Keep site colors and typography as semantic tokens in src/styles.css so the visual identity remains consistent.
+- Store app imagery as Lovable CDN asset pointers, not binary files in the repository, to keep source control lightweight.

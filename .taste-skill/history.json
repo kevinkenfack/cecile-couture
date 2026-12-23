@@ -1,0 +1,82 @@
+{
+ "moments": [],
+ "palettes": [],
+ "types": [],
+ "dealt": [
+  "schibsted",
+  "onest",
+  "work-sans"
+ ],
+ "layout": {
+  "service:nav": [
+   "nav-two-rows"
+  ],
+  "service:footer": [
+   "footer-visit"
+  ],
+  "service:close": [
+   "sec-close-cta-centred-heading-band-turns-colour"
+  ],
+  "service:buttons": [
+   "block"
+  ],
+  "service:mark": [
+   "arc"
+  ],
+  "service:density": [
+   "open"
+  ],
+  "service:align": [
+   "centred heads on proof and close"
+  ],
+  "service:pictures": [
+   "soft"
+  ],
+  "service:offer": [
+   "split-5-7"
+  ],
+  "service:showcase": [
+   "story"
+  ],
+  "service:feature": [
+   "edge-split",
+   "mirrored"
+  ],
+  "service:visit": [
+   "split-6-6"
+  ],
+  "service:rhythm": [
+   "service-b"
+  ]
+ },
+ "entrances": [
+  "rise"
+ ],
+ "headingReveals": [
+  "words"
+ ],
+ "pictureReveals": [
+  "fade"
+ ],
+ "curves": [
+  "soft"
+ ],
+ "hovers": [
+  "colour"
+ ],
+ "ideas": [
+  "order-pad",
+  "colour-half",
+  "quote-and-measure",
+  "year-axis"
+ ],
+ "stories": [
+  "work-path"
+ ],
+ "patterns": [
+  "sec-pinned-giant-word-sequence"
+ ],
+ "patternsLast": [
+  "sec-pinned-giant-word-sequence"
+ ]
+}

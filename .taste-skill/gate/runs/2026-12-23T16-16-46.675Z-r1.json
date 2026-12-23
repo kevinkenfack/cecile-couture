@@ -1,0 +1,99 @@
+{
+  "at": "2026-12-23T16:16:46.675Z",
+  "status": "fail",
+  "round": 1,
+  "quick": false,
+  "reused": false,
+  "page": "http://localhost:8080/",
+  "fingerprint": "946e28e60f0fdaf1",
+  "checkFingerprint": "946e28e60f0fdaf1",
+  "asks": [],
+  "fails": [
+    {
+      "check": "signature-unmarked",
+      "where": "#approche",
+      "msg": "no section is marked data-signature; the notes name #approche",
+      "fix": "put data-signature (and data-own) on the section that carries the signature move, #approche",
+      "widths": [],
+      "ids": [
+        "signature-unmarked"
+      ],
+      "wheres": [
+        "#approche"
+      ]
+    },
+    {
+      "check": "experience-missing",
+      "where": "(the page)",
+      "hard": true,
+      "widths": [],
+      "from": "gate",
+      "msg": "the plan deals the architecture sideways-chapter and the page holds no data-ar-track",
+      "fix": "build sideways-chapter from assets/architecture/sideways-chapter.html (its data-ar-track and .ar-sideways, with assets/architecture/architecture.js and .css) with the client's own content at each step (references/architecture.md); a swap to another built architecture is planned with start.mjs plan --architecture <id> and written as Swap: <id> | <why> in .taste-skill/copy.md",
+      "ids": [
+        "experience-missing"
+      ],
+      "wheres": [
+        "(the page)"
+      ]
+    }
+  ],
+  "warns": [
+    {
+      "check": "big-beat",
+      "where": "#approche",
+      "msg": "the plan's big moment (architecture sideways-chapter on #approche) names no beat of the story work-path (\"turn\" is none of its beats), so it moves only to be seen",
+      "fix": "make the big moment the story's turn (turn on #approche, a steps): write Turn: #<id> | <kind> | <what changes> in .taste-skill/copy.md and run start.mjs plan --redeal (references/story.md, The turn)",
+      "widths": [],
+      "wheres": [
+        "#approche"
+      ]
+    }
+  ],
+  "crashed": [
+    "the copy (the page showed no <main>, <section> or <h1> to lint)",
+    "the motion (the page showed no <main>, <section> or <h1> to lint)",
+    "consistency.mjs gave no report (exit 2: consistency: Chrome did not start (Browser.getVersion: the browser closed its pipe))",
+    "check.mjs could not run (exit 2: check: Chrome did not start (Browser.getVersion: the browser closed its pipe))"
+  ],
+  "seconds": {
+    "consistency": 0,
+    "layout": 0
+  },
+  "composed": null,
+  "licensed": [],
+  "report": [],
+  "quiet": [],
+  "open": [
+    {
+      "check": "signature-unmarked",
+      "where": "#approche",
+      "msg": "no section is marked data-signature; the notes name #approche",
+      "fix": "put data-signature (and data-own) on the section that carries the signature move, #approche",
+      "widths": [],
+      "ids": [
+        "signature-unmarked"
+      ],
+      "wheres": [
+        "#approche"
+      ]
+    },
+    {
+      "check": "experience-missing",
+      "where": "(the page)",
+      "hard": true,
+      "widths": [],
+      "from": "gate",
+      "msg": "the plan deals the architecture sideways-chapter and the page holds no data-ar-track",
+      "fix": "build sideways-chapter from assets/architecture/sideways-chapter.html (its data-ar-track and .ar-sideways, with assets/architecture/architecture.js and .css) with the client's own content at each step (references/architecture.md); a swap to another built architecture is planned with start.mjs plan --architecture <id> and written as Swap: <id> | <why> in .taste-skill/copy.md",
+      "ids": [
+        "experience-missing"
+      ],
+      "wheres": [
+        "(the page)"
+      ]
+    }
+  ],
+  "waivers": [],
+  "waived": []
+}

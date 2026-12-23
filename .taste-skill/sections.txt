@@ -1,0 +1,6 @@
+#top | beat arrival | que propose Cecilie | couture et contact WhatsApp | family hero | width wide | shows tissu et vêtement | brief et illustration
+#prestations | beat explain | quel service choisir | trois prestations proposées | family service-list | width wide | shows prestations | à confirmer
+#approche | beat turn | comment commencer | trois étapes proposées | family process | width wide | shows passage de l’idée au vêtement | proposition
+#inspirations | beat evidence | quel univers | textures et tissus | family gallery | width wide | shows images d’ambiance | illustration générée
+#philosophie | beat result | quelle intention | vos envies guident le projet | family statement | width wide | shows intention | proposition
+#contact | beat close | comment contacter | lien WhatsApp réel | family close | width wide | shows action principale | numéro fourni

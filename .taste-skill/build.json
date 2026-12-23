@@ -1,0 +1,11 @@
+{
+ "page": null,
+ "url": "http://localhost:8080/",
+ "root": null,
+ "kind": "service",
+ "category": "couture",
+ "primary": "Contacter sur WhatsApp",
+ "rounds": 3,
+ "start": "2026-12-23T16:13:08.445Z",
+ "by": "gate.mjs --start"
+}

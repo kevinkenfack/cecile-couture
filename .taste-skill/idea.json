@@ -1,0 +1,67 @@
+{
+ "version": 1,
+ "kind": "service",
+ "concept": "Des couleurs de tissu portent une page courte qui invite à parler directement à la couturière.",
+ "inputs": {
+  "sections": "9bf70f37e50a57e8",
+  "idea": "6e1781a05e204c64",
+  "signature": "b1be9d25ca8dd54c"
+ },
+ "counts": {
+  "rows": 6,
+  "own": 4,
+  "generic": 2,
+  "kept": 0,
+  "alternative": 0
+ },
+ "signature": {
+  "id": "approche",
+  "text": "#approche | un tissu et trois étapes de création | une composition photographique et une liste simple",
+  "verdict": "own"
+ },
+ "rows": [
+  {
+   "id": "top",
+   "verdict": "own",
+   "blocks": [],
+   "moves": []
+  },
+  {
+   "id": "prestations",
+   "verdict": "own",
+   "blocks": [],
+   "moves": []
+  },
+  {
+   "id": "approche",
+   "verdict": "own",
+   "blocks": [],
+   "moves": []
+  },
+  {
+   "id": "inspirations",
+   "verdict": "generic",
+   "generic": "social-grid",
+   "share": 0.16,
+   "alternatives": []
+  },
+  {
+   "id": "philosophie",
+   "verdict": "own",
+   "blocks": [],
+   "moves": []
+  },
+  {
+   "id": "contact",
+   "verdict": "generic",
+   "generic": "closing-cta-band",
+   "share": 0.11,
+   "alternatives": [
+    "giant-wordmark-end",
+    "recipe:close-word",
+    "sec-close-cta-two-paths-with-letter-card"
+   ]
+  }
+ ],
+ "open": []
+}

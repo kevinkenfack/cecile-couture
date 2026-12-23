@@ -1,0 +1,363 @@
+{
+  "move": {
+    "id": "range-opened",
+    "fact": null,
+    "why": "no fact of the brief fits a move",
+    "score": 0,
+    "quotes": [],
+    "line": "an index of the named items; one item grows to the stage (the fallback, never the peak)",
+    "readout": "the item's name and its fact",
+    "form": "type",
+    "axis": {
+      "unit": "items",
+      "text": "none: the named items",
+      "from": "",
+      "to": "",
+      "points": []
+    },
+    "beats": [
+      "each named item of the brief with one fact; one grows to the stage"
+    ],
+    "facts": [],
+    "terms": [],
+    "carrier": {
+      "kind": "architecture",
+      "id": "sideways-chapter"
+    },
+    "row": "#approche"
+  },
+  "architecture": "sideways-chapter",
+  "opening": {
+    "id": "reel-from-words",
+    "row": "#prestations"
+  },
+  "grade": {
+    "id": "neutral",
+    "temp": 0,
+    "sat": 0.95,
+    "light": "day"
+  },
+  "typeEvents": {
+    "statement": [
+      3.5,
+      5
+    ],
+    "hero": 7,
+    "moments": []
+  },
+  "scenes": [
+    {
+      "id": "#top",
+      "role": "split",
+      "heading": "statement",
+      "ground": "--p-bg"
+    },
+    {
+      "id": "#prestations",
+      "role": "quiet",
+      "heading": "quiet",
+      "ground": "--p-bg"
+    },
+    {
+      "id": "#approche",
+      "role": "split",
+      "heading": "statement",
+      "size": "statement",
+      "ground": "--p-bg"
+    },
+    {
+      "id": "#inspirations",
+      "role": "bleed",
+      "heading": "statement",
+      "bleed": true,
+      "ground": "--p-bg"
+    },
+    {
+      "id": "#philosophie",
+      "role": "display",
+      "heading": "display",
+      "ground": "--p-bg"
+    },
+    {
+      "id": "#contact",
+      "role": "object",
+      "heading": "quiet",
+      "ground": "--p-accent"
+    }
+  ],
+  "moment": {
+    "kind": "architecture",
+    "id": "sideways-chapter",
+    "row": "#approche",
+    "hold": 2,
+    "beat": "turn",
+    "shows": "steps"
+  },
+  "picture": {
+    "id": "photo",
+    "family": "photo",
+    "returns": []
+  },
+  "words": {
+    "screens": 8.5,
+    "target": 240,
+    "lo": 220,
+    "hi": 290,
+    "warn": 300,
+    "held": true
+  },
+  "scale": "picture",
+  "wordmark": {
+    "face": "Schibsted Grotesk",
+    "big": "none"
+  },
+  "rhythm": {
+    "id": "service-b",
+    "of": 4,
+    "usualSections": 6,
+    "range": [
+      6,
+      8
+    ],
+    "sequence": [
+      "hero",
+      "about",
+      "steps",
+      "case-studies",
+      "single-quote",
+      "closing-action"
+    ],
+    "widths": [
+      "content",
+      "content",
+      "content",
+      "wide",
+      "reading",
+      "reading"
+    ],
+    "families": [
+      "hero",
+      "service-list",
+      "process",
+      "gallery",
+      "statement",
+      "close"
+    ],
+    "mapped": [
+      {
+        "subject": "tissu et vêtement",
+        "family": "hero",
+        "width": "wide"
+      },
+      {
+        "subject": "prestations",
+        "family": "service-list",
+        "width": "wide"
+      },
+      {
+        "subject": "passage de l’idée au vêtement",
+        "family": "process",
+        "width": "wide"
+      },
+      {
+        "subject": "images d’ambiance",
+        "family": "gallery",
+        "width": "wide"
+      },
+      {
+        "subject": "intention",
+        "family": "statement",
+        "width": "wide"
+      },
+      {
+        "subject": "action principale",
+        "family": "close",
+        "width": "wide"
+      }
+    ],
+    "rules": "Drop unsupported subjects. Use one wide view and change content width twice. At seven sections use four families or more. Keep consecutive splits to two."
+  },
+  "signature": "#approche | un tissu et trois étapes de création | une composition photographique et une liste simple",
+  "actionColour": "accent",
+  "footerWordmark": false,
+  "headline": "split",
+  "shows": [
+    "tissu et vêtement",
+    "prestations",
+    "passage de l’idée au vêtement",
+    "images d’ambiance",
+    "intention",
+    "action principale"
+  ],
+  "version": "2.5.4",
+  "kind": "service",
+  "pageType": "service",
+  "trade": "studio",
+  "temper": "quiet",
+  "temperWhy": "a service page",
+  "sections": 6,
+  "palette": "swap-pastels",
+  "type": "schibsted",
+  "typeUse": "Schibsted Grotesk for everything, large and tight in the display and statement roles",
+  "colour": {
+    "id": "colour-blocks",
+    "why": "the dealt close stands on the brand colour: one muted block, the close",
+    "grounds": [
+      "--p-bg",
+      "--p-bg",
+      "--p-bg",
+      "--p-bg",
+      "--p-bg",
+      "--p-accent"
+    ],
+    "hex": {
+      "--p-bg": "#fdfdfd",
+      "--p-surface": "#d6ebf9",
+      "--p-accent": "#055b61",
+      "--p-inv-bg": "#141414",
+      "--p-inv-surface": "#2d2d2d"
+    }
+  },
+  "typeNext": [
+    "onest",
+    "work-sans"
+  ],
+  "hero": "split",
+  "heroScale": "large",
+  "heroAlign": "left",
+  "heroPeek": false,
+  "heroBook": false,
+  "entrance": "rise",
+  "motionDeal": 2,
+  "headingReveal": "words",
+  "curve": "soft",
+  "hover": "colour",
+  "reveals": "rise",
+  "nav": "nav-two-rows",
+  "footer": "footer-visit",
+  "close": "sec-close-cta-centred-heading-band-turns-colour",
+  "buttons": "block",
+  "mark": "arc",
+  "grounds": {
+    "pattern": "band",
+    "bySection": [
+      "page",
+      "ground-surface",
+      "page",
+      "page",
+      "page",
+      "page"
+    ]
+  },
+  "density": "open",
+  "align": "centred heads on proof and close",
+  "pictures": "soft",
+  "compositions": {
+    "offer": "split-5-7",
+    "showcase": "story",
+    "feature": [
+      "edge-split",
+      "mirrored"
+    ],
+    "visit": "split-6-6"
+  },
+  "own": 2,
+  "ideas": [
+    "order-pad",
+    "colour-half",
+    "quote-and-measure",
+    "year-axis"
+  ],
+  "sub": [
+    "data-picture",
+    "brand-mark"
+  ],
+  "moments": [],
+  "rides": {},
+  "thirds": {},
+  "big": {
+    "id": "photo-bleed",
+    "row": "#top",
+    "how": "the photograph edge to edge, still, the page scrolling past it",
+    "role": "bleed",
+    "beat": "turn",
+    "callback": {
+      "row": "#contact",
+      "how": "calls back to photo-bleed: in words: the hero’s line answered (what it promised, now booked or sent), or the thing itself as a line; never the hero’s photograph again (photo-repeat FAILs any file twice): a photograph of the hero’s subject only when the client supplied a second frame of it; never a generic band"
+    }
+  },
+  "parts": [
+    {
+      "id": "nav-highlight",
+      "path": "assets/motion/parts/nav-highlight/demo.html",
+      "needs": "Use real desktop links; group children only where supplied."
+    },
+    {
+      "id": "menu-sheet",
+      "path": "assets/motion/parts/menu-sheet/demo.html",
+      "needs": "Use the same destinations on a phone."
+    },
+    {
+      "id": "form-states",
+      "path": "assets/motion/parts/form-states/demo.html",
+      "needs": "No form supplied. Keep the form part available for a real submission."
+    },
+    {
+      "id": "step-rail",
+      "path": "assets/motion/parts/step-rail/demo.html",
+      "needs": "Give each ordered step its own picture."
+    }
+  ],
+  "gradient": null,
+  "demo": null,
+  "tools": "grain at native size on an untextured closing band; pattern only with a diagram or map; shape only around a picture; shadow only on a floating product window, device, dialog or menu; one surface on navigation crossing a picture; divider against the incoming ground",
+  "seed": "db8a82fda212032e",
+  "scene": null,
+  "effect": null,
+  "story": "work-path",
+  "turn": {
+    "beat": "turn",
+    "row": "#approche",
+    "kinds": [
+      "steps",
+      "change"
+    ],
+    "what": "the step where the product does the work, its object changing state",
+    "from": "copy.md"
+  },
+  "brief": "Simple landing page Cecilie Couture, chaleureuse et colorée, contact WhatsApp, courte, sans animation",
+  "pairs": {
+    "hero": null,
+    "views": [],
+    "sections": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  "patterns": {
+    "sections": [],
+    "heroes": [],
+    "motion": [],
+    "pinned": [
+      "#philosophie"
+    ]
+  },
+  "deal": {
+    "at": "2026-12-23T16:14:55.437Z",
+    "inputs": {
+      "action": "link",
+      "brief": "Simple landing page Cecilie Couture, chaleureuse et colorée, contact WhatsApp, courte, sans animation",
+      "carry": "words,list,steps",
+      "has": "steps,names:3",
+      "hero": "split",
+      "page": "service",
+      "section-plan": ".taste-skill/sections.txt",
+      "trade": "studio"
+    }
+  },
+  "pictureReveal": "fade"
+}
