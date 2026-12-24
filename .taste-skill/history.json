@@ -5,78 +5,115 @@
  "dealt": [
   "schibsted",
   "onest",
-  "work-sans"
+  "work-sans",
+  "sofia-condensed",
+  "schibsted",
+  "albert"
  ],
  "layout": {
   "service:nav": [
-   "nav-two-rows"
+   "nav-two-rows",
+   "nav-corners"
   ],
   "service:footer": [
-   "footer-visit"
+   "footer-visit",
+   "footer-dark"
   ],
   "service:close": [
-   "sec-close-cta-centred-heading-band-turns-colour"
+   "sec-close-cta-centred-heading-band-turns-colour",
+   "close-split"
   ],
   "service:buttons": [
-   "block"
+   "block",
+   "solid"
   ],
   "service:mark": [
-   "arc"
+   "arc",
+   "stack"
   ],
   "service:density": [
-   "open"
+   "open",
+   "regular"
   ],
   "service:align": [
-   "centred heads on proof and close"
+   "centred heads on proof and close",
+   "left"
   ],
   "service:pictures": [
-   "soft"
+   "soft",
+   "square"
   ],
   "service:offer": [
-   "split-5-7"
+   "split-5-7",
+   "list-tall"
   ],
   "service:showcase": [
-   "story"
+   "story",
+   "mirrored"
   ],
   "service:feature": [
    "edge-split",
-   "mirrored"
+   "mirrored",
+   "offset-pair",
+   "bleed-panel"
   ],
   "service:visit": [
+   "split-6-6",
    "split-6-6"
   ],
   "service:rhythm": [
+   "service-b",
    "service-b"
   ]
  },
  "entrances": [
-  "rise"
+  "rise",
+  "unveil"
  ],
  "headingReveals": [
-  "words"
+  "words",
+  "none"
  ],
  "pictureReveals": [
+  "fade",
   "fade"
  ],
  "curves": [
-  "soft"
+  "soft",
+  "out"
  ],
  "hovers": [
+  "colour",
   "colour"
  ],
  "ideas": [
   "order-pad",
   "colour-half",
   "quote-and-measure",
-  "year-axis"
+  "year-axis",
+  "route",
+  "pantry-tiles",
+  "menu-board",
+  "edition-archive"
  ],
  "stories": [
+  "work-path",
   "work-path"
  ],
  "patterns": [
-  "sec-pinned-giant-word-sequence"
+  "sec-pinned-giant-word-sequence",
+  "sec-gallery-offset-pairs-one-cross",
+  "sec-statement-right-half-statement-with-button"
  ],
  "patternsLast": [
-  "sec-pinned-giant-word-sequence"
+  "sec-gallery-offset-pairs-one-cross",
+  "sec-statement-right-half-statement-with-button"
+ ],
+ "scenes": [
+  {
+   "id": "window-relay-with-stamps",
+   "at": "2026-12-24T05:02:08.426Z",
+   "seed": "01588c498adeab8d"
+  }
  ]
 }

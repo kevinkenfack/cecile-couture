@@ -93,12 +93,14 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     links: [
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
-      { rel: "stylesheet", href: "https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" },
+      { rel: "stylesheet", href: "https://fonts.googleapis.com/css2?family=Sofia+Sans+Condensed:wght@400..700&family=Sofia+Sans:wght@400..600&display=swap" },
       {
         rel: "stylesheet",
         href: appCss,
       },
       { rel: "icon", href: "/favicon.svg", type: "image/svg+xml" },
+      { rel: "stylesheet", href: "/assets/architecture/architecture.css" },
+      { rel: "stylesheet", href: "/assets/openings/openings.css" },
     ],
   }),
   shellComponent: RootShell,
@@ -109,7 +111,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
 
 function RootShell({ children }: { children: ReactNode }) {
   return (
-    <html lang="fr" data-type="service">
+    <html lang="fr" data-type="service" data-architecture="sideways-chapter" data-motion="live" data-density="regular" data-pictures="square" data-grade="neutral" suppressHydrationWarning>
       <head>
         <HeadContent />
       </head>

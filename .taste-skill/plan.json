@@ -49,28 +49,28 @@
     {
       "id": "#top",
       "role": "split",
-      "heading": "statement",
-      "ground": "--p-bg"
-    },
-    {
-      "id": "#prestations",
-      "role": "quiet",
       "heading": "quiet",
       "ground": "--p-bg"
     },
     {
-      "id": "#approche",
-      "role": "split",
+      "id": "#prestations",
+      "role": "bleed",
       "heading": "statement",
       "size": "statement",
+      "bleed": true,
       "ground": "--p-bg"
     },
     {
+      "id": "#approche",
+      "role": "quiet",
+      "heading": "quiet",
+      "ground": "--p-inv-bg"
+    },
+    {
       "id": "#inspirations",
-      "role": "bleed",
+      "role": "object",
       "heading": "statement",
-      "bleed": true,
-      "ground": "--p-bg"
+      "ground": "--p-inv-bg"
     },
     {
       "id": "#philosophie",
@@ -80,9 +80,9 @@
     },
     {
       "id": "#contact",
-      "role": "object",
+      "role": "quiet",
       "heading": "quiet",
-      "ground": "--p-accent"
+      "ground": "--p-bg"
     }
   ],
   "moment": {
@@ -108,8 +108,8 @@
   },
   "scale": "picture",
   "wordmark": {
-    "face": "Schibsted Grotesk",
-    "big": "none"
+    "face": "Sofia Sans Condensed",
+    "big": "footer"
   },
   "rhythm": {
     "id": "service-b",
@@ -196,80 +196,81 @@
   "temper": "quiet",
   "temperWhy": "a service page",
   "sections": 6,
-  "palette": "swap-pastels",
-  "type": "schibsted",
-  "typeUse": "Schibsted Grotesk for everything, large and tight in the display and statement roles",
+  "palette": "blush-sage-slate",
+  "type": "sofia-condensed",
+  "typeUse": "Sofia Sans Condensed display / Sofia Sans text",
   "colour": {
-    "id": "colour-blocks",
-    "why": "the dealt close stands on the brand colour: one muted block, the close",
+    "id": "dark-stage",
+    "why": "the page’s one experience takes a dark ground",
     "grounds": [
       "--p-bg",
       "--p-bg",
+      "--p-inv-bg",
+      "--p-inv-bg",
       "--p-bg",
-      "--p-bg",
-      "--p-bg",
-      "--p-accent"
+      "--p-bg"
     ],
     "hex": {
-      "--p-bg": "#fdfdfd",
-      "--p-surface": "#d6ebf9",
-      "--p-accent": "#055b61",
-      "--p-inv-bg": "#141414",
-      "--p-inv-surface": "#2d2d2d"
+      "--p-bg": "#ffffff",
+      "--p-surface": "#ebebeb",
+      "--p-accent": "#2f5204",
+      "--p-inv-bg": "#2c3620",
+      "--p-inv-surface": "#404935"
     }
   },
   "typeNext": [
-    "onest",
-    "work-sans"
+    "schibsted",
+    "albert"
   ],
   "hero": "split",
-  "heroScale": "large",
+  "heroScale": "quiet",
   "heroAlign": "left",
   "heroPeek": false,
   "heroBook": false,
-  "entrance": "rise",
+  "entrance": "unveil",
   "motionDeal": 2,
-  "headingReveal": "words",
-  "curve": "soft",
+  "headingReveal": "none",
+  "curve": "out",
   "hover": "colour",
   "reveals": "rise",
-  "nav": "nav-two-rows",
-  "footer": "footer-visit",
-  "close": "sec-close-cta-centred-heading-band-turns-colour",
-  "buttons": "block",
-  "mark": "arc",
+  "nav": "nav-corners",
+  "footer": "footer-dark",
+  "close": "close-split",
+  "buttons": "solid",
+  "mark": "stack",
   "grounds": {
-    "pattern": "band",
+    "pattern": "one",
     "bySection": [
       "page",
-      "ground-surface",
+      "page",
       "page",
       "page",
       "page",
       "page"
     ]
   },
-  "density": "open",
-  "align": "centred heads on proof and close",
-  "pictures": "soft",
+  "density": "regular",
+  "align": "left",
+  "pictures": "square",
   "compositions": {
-    "offer": "split-5-7",
-    "showcase": "story",
+    "offer": "list-tall",
+    "showcase": "mirrored",
     "feature": [
-      "edge-split",
-      "mirrored"
+      "offset-pair",
+      "bleed-panel"
     ],
     "visit": "split-6-6"
   },
   "own": 2,
   "ideas": [
-    "order-pad",
-    "colour-half",
-    "quote-and-measure",
-    "year-axis"
+    "route",
+    "pantry-tiles",
+    "menu-board",
+    "edition-archive"
   ],
   "sub": [
     "data-picture",
+    "image-direction",
     "brand-mark"
   ],
   "moments": [],
@@ -306,12 +307,17 @@
       "id": "step-rail",
       "path": "assets/motion/parts/step-rail/demo.html",
       "needs": "Give each ordered step its own picture."
+    },
+    {
+      "id": "snap-gallery",
+      "path": "assets/motion/parts/snap-gallery/demo.html",
+      "needs": "Use the ordered photographs and their captions."
     }
   ],
   "gradient": null,
   "demo": null,
-  "tools": "grain at native size on an untextured closing band; pattern only with a diagram or map; shape only around a picture; shadow only on a floating product window, device, dialog or menu; one surface on navigation crossing a picture; divider against the incoming ground",
-  "seed": "db8a82fda212032e",
+  "tools": "grain at native size on an untextured closing band; pattern only with a diagram or map; shape around a supplied photograph; shadow only on a floating product window, device, dialog or menu; one surface on navigation crossing a picture; divider against the incoming ground",
+  "seed": "01588c498adeab8d",
   "scene": null,
   "effect": null,
   "story": "work-path",
@@ -325,7 +331,7 @@
     "what": "the step where the product does the work, its object changing state",
     "from": "copy.md"
   },
-  "brief": "Simple landing page Cecilie Couture, chaleureuse et colorée, contact WhatsApp, courte, sans animation",
+  "brief": "Simple landing page Cecilie Couture, chaleureuse et colorée, trois prestations de couture, contact WhatsApp, suivre le guide avec son chapitre animé",
   "pairs": {
     "hero": null,
     "views": [],
@@ -342,17 +348,15 @@
     "sections": [],
     "heroes": [],
     "motion": [],
-    "pinned": [
-      "#philosophie"
-    ]
+    "pinned": []
   },
   "deal": {
-    "at": "2026-12-23T16:14:55.437Z",
+    "at": "2026-12-24T05:02:08.226Z",
     "inputs": {
       "action": "link",
-      "brief": "Simple landing page Cecilie Couture, chaleureuse et colorée, contact WhatsApp, courte, sans animation",
-      "carry": "words,list,steps",
-      "has": "steps,names:3",
+      "brief": "Simple landing page Cecilie Couture, chaleureuse et colorée, trois prestations de couture, contact WhatsApp, suivre le guide avec son chapitre animé",
+      "carry": "words,list,photos,steps",
+      "has": "photo,pictures:4,steps,names:3",
       "hero": "split",
       "page": "service",
       "section-plan": ".taste-skill/sections.txt",

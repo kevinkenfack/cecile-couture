@@ -4,7 +4,7 @@
  "concept": "Des couleurs de tissu portent une page courte qui invite à parler directement à la couturière.",
  "inputs": {
   "sections": "9bf70f37e50a57e8",
-  "idea": "6e1781a05e204c64",
+  "idea": "a6e10e708ef07686",
   "signature": "b1be9d25ca8dd54c"
  },
  "counts": {
@@ -35,8 +35,18 @@
   {
    "id": "approche",
    "verdict": "own",
-   "blocks": [],
-   "moves": []
+   "blocks": [
+    "attr:data-scroll=marquee",
+    "attr:data-scroll=pan",
+    "scene:room-walk-track",
+    "recipe:comparison-table",
+    "sec-figures-corner-tick-card-strip"
+   ],
+   "moves": [
+    "sweep-in-drawing-on-load",
+    "an-evening-as-an-icon-line",
+    "hairlines-that-draw-themselves"
+   ]
   },
   {
    "id": "inspirations",
