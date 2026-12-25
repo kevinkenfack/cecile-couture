@@ -35,7 +35,7 @@ function CouturePage() {
     for (const src of ['/assets/openings/openings.js', '/assets/architecture/architecture.js']) {
       if (document.querySelector(`script[src="${src}"]`)) continue;
       const script = document.createElement('script');
-      script.src = src; script.async = false;
+      script.type = "module"; script.src = src; script.async = false;
       document.body.appendChild(script);
     }
   }, []);
@@ -45,20 +45,20 @@ function CouturePage() {
     document.addEventListener('keydown', close);
     return () => document.removeEventListener('keydown', close);
   }, [menuOpen]);
-  return <div className="couture-page" data-ready={ready ? 'true' : 'false'}>
+  return <>
     {/* PLAN: service, work-path; split quiet hero; reel-from-words opening; sideways-chapter on #approche; Sofia Sans; dark chapter; six sections. */}
     <a className="skip-link" href="#contenu">Aller au contenu</a>
-    <header className="site-header">
-      <a href="#top" className="wordmark" aria-label="Cecilie Couture, accueil">cecilie<span>couture</span><span className="brand-dot" aria-hidden="true">.</span></a>
+    <header className="site-header nav nav-corners">
+      <a href="#top" className="wordmark nav__logo" data-logo aria-label="Cecilie Couture, accueil">cecilie<span>couture</span><span className="brand-dot" aria-hidden="true">.</span></a>
       <nav className="desktop-nav" aria-label="Navigation principale"><a href="#prestations">Le savoir-faire</a><a href="#approche">L’approche</a><a href="#inspirations">Les inspirations</a></nav>
       <a className="header-contact" href={whatsapp} target="_blank" rel="noopener noreferrer">Discutons ensemble <ArrowUpRight size={16} aria-hidden="true" /></a>
       <button id="menu-toggle" className="menu-toggle" aria-label={menuOpen ? 'Fermer le menu' : 'Ouvrir le menu'} aria-expanded={menuOpen} aria-controls="mobile-navigation" onClick={() => setMenuOpen(!menuOpen)}>{menuOpen ? <X size={24}/> : <Menu size={24}/>}</button>
       {menuOpen && <nav id="mobile-navigation" className="mobile-nav" aria-label="Navigation mobile"><a href="#prestations" onClick={() => setMenuOpen(false)}>Le savoir-faire</a><a href="#approche" onClick={() => setMenuOpen(false)}>L’approche</a><a href="#inspirations" onClick={() => setMenuOpen(false)}>Les inspirations</a><a href={whatsapp} target="_blank" rel="noopener noreferrer" onClick={() => setMenuOpen(false)}>Discutons ensemble</a></nav>}
     </header>
-    <main id="contenu">
+    <main id="contenu" data-ready={ready ? 'true' : 'false'}>
       <section id="top" className="hero hero--split section" data-hero-scale="quiet" data-hero-align="left" data-enter="unveil" data-opening="reel-from-words" data-own="atelier-opening" data-scene="split" data-ground="page">
-        <div className="hero-copy hero__text"><h1><span data-op-word>Vos envies</span><br/><span data-op-word>prennent forme.</span></h1><div className="op-leaves"><p>Couture sur mesure, retouches et tenues de cérémonie. Des pièces pensées pour vous, avec Cecilie.</p><ContactLink/><a className="quiet-link" href="#prestations">Voir le savoir-faire</a></div></div>
-        <figure className="hero-photo hero__media" data-op-reel data-ratio="3:2"><img src={outils.url} alt="Ciseaux, fil orange et mètre de couture" width={1800} height={1200} fetchPriority="high" data-source="stand-in" data-subject="outils de couture"/></figure>
+        <div className="hero-copy hero__text"><h1><span data-op-word>Vos envies</span><br/><span data-op-word>prennent forme.</span></h1><div className="op-leaves"><p>Couture sur mesure, retouches et tenues de cérémonie. Des pièces pensées pour vous, avec Cecilie.</p><ContactLink/><span className="platform-note">Contact sur WhatsApp</span><a className="quiet-link" href="#prestations">Voir le savoir-faire</a></div></div>
+        <figure className="hero-photo hero__media" data-op-reel data-big="photo-bleed" data-ratio="3:2"><img src={outils.url} alt="Ciseaux, fil orange et mètre de couture" width={1800} height={1200} fetchPriority="high" data-source="stand-in" data-subject="outils de couture"/></figure>
       </section>
       <section id="prestations" className="services section" data-op-next data-own="sewing-services" data-scene="bleed" data-ground="page" data-bleed>
         <div className="op-stage">
@@ -81,9 +81,9 @@ function CouturePage() {
         </div>
       </section>
       <section id="inspirations" className="inspirations section" data-own="fabric-colours" data-scene="object" data-ground="inverse"><div className="section-heading"><h2>De la couleur.<br/>Du caractère.</h2><p>Une couleur que vous aimez, une texture qui vous attire : gardez vos inspirations pour notre conversation.</p></div><div className="colour-composition" aria-hidden="true"><span/><span/><span/></div><p className="inspiration-line">Votre inspiration donne le premier fil.</p></section>
-      <section id="philosophie" className="philosophy section" data-own="personal-style" data-scene="display" data-ground="page"><h2>Le style,<br/>c’est le vôtre.</h2><p>Une couleur que vous aimez. Une coupe dans laquelle vous vous sentez bien. Votre envie reste le point de départ.</p></section>
-      <section id="contact" className="contact-section section" data-own="whatsapp-close" data-scene="quiet" data-ground="page"><h2>Et si on<br/>en parlait ?</h2><div><p>Vos envies prennent forme à partir d’un échange.<br/>Une retouche à faire ou une tenue à imaginer ?</p><ContactLink/><span className="contact-note">Sur WhatsApp, tout simplement.</span></div></section>
+      <section id="philosophie" className="philosophy section" data-own="personal-style" data-scene="display" data-ground="page"><h2>Le style,<br/>c’est le vôtre.</h2><p>Une couleur aimée, une coupe confortable. Vos envies guident le projet.</p></section>
+      <section id="contact" className="contact-section section close--split close-split" data-own="whatsapp-close" data-scene="quiet" data-ground="page"><h2>Et si on<br/>en parlait ?</h2><div><p>Vos envies prennent forme à partir d’un échange.<br/>Une retouche à faire ou une tenue à imaginer ?</p><ContactLink/><span className="contact-note">Sur WhatsApp, tout simplement.</span></div></section>
     </main>
-    <footer className="site-footer"><a href="#top" className="wordmark" aria-label="Cecilie Couture, retour en haut">cecilie<span>couture</span><span className="brand-dot" aria-hidden="true">.</span></a><p>Des envies, du fil et vous.</p><a href="#credits-photos">Crédits photos</a><span>© {new Date().getFullYear()} Cecilie Couture</span><details id="credits-photos"><summary>Photographies d’inspiration</summary><p>Ces images sous licence CC0 ne représentent pas les réalisations de Cecilie.</p><ul><li><a href="https://commons.wikimedia.org/wiki/File:Pexels-photo-461035.jpg" target="_blank" rel="noopener noreferrer">Outils : Myriams-Fotos</a></li><li><a href="https://commons.wikimedia.org/wiki/File:Recurso,_imagen_de_grande.jpg" target="_blank" rel="noopener noreferrer">Nuancier : martynaszulist</a></li><li><a href="https://commons.wikimedia.org/wiki/File:Pile_of_thread_(Unsplash).jpg" target="_blank" rel="noopener noreferrer">Fils : Terri Bleeker</a></li><li><a href="https://commons.wikimedia.org/wiki/File:Antique_sewing_machine_(Unsplash).jpg" target="_blank" rel="noopener noreferrer">Machine : Annie Spratt</a></li></ul><a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener noreferrer">Licence CC0 1.0</a></details></footer>
-  </div>;
+    <footer className="site-footer footer footer--dark footer-dark"><a href="#top" className="wordmark nav__logo" data-logo aria-label="Cecilie Couture, retour en haut">cecilie<span>couture</span><span className="brand-dot" aria-hidden="true">.</span></a><p>Des envies, du fil et vous.</p><a href="/credits-photos">Photographies d’inspiration : crédits CC0</a><span>© {new Date().getFullYear()} Cecilie Couture</span></footer>
+  </>;
 }

@@ -5,7 +5,7 @@ What it is: Une couturière nommée Cecilie Couture.
 Category: couture
 For whom: Personnes cherchant une tenue adaptée à leurs envies. Not for: non précisé.
 True difference: Le brief ne fournit pas de différence vérifiable.
-Numbers: Aucun prix, horaire ou délai fourni.
+Numbers: WhatsApp professionnel fourni par le propriétaire : +237671262483. Aucun prix, horaire ou délai fourni.
 People: Cecilie, couturière.
 Offer: Contacter sur WhatsApp au numéro fourni par le propriétaire.
 Products: Créations sur mesure, retouches, tenues de cérémonie (prestations confirmées).
@@ -45,6 +45,7 @@ Spine:
 H1: Vos envies prennent forme.
 Lead: Couture sur mesure, retouches et tenues de cérémonie. Des pièces pensées pour vous, avec Cecilie.
 Button: Parlons de votre projet
+Note: Contact sur WhatsApp
 H2: Une tenue, mille possibilités.
 Text: Trouvons ensemble la coupe, le tissu et les détails.
 H3: Créer à votre mesure
@@ -69,4 +70,4 @@ Text: Une retouche à faire ou une tenue à imaginer ? Le premier fil, c’est v
 Button: Parlons de votre projet
 
 H2: Le style, c’est le vôtre.
-Text: Une couleur que vous aimez. Une coupe dans laquelle vous vous sentez bien. Votre envie reste le point de départ.
+Text: Une couleur aimée, une coupe confortable. Vos envies guident le projet.

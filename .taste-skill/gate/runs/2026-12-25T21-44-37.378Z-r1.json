@@ -1,0 +1,1352 @@
+{
+  "at": "2026-12-25T21:44:37.378Z",
+  "status": "quick",
+  "round": 1,
+  "quick": true,
+  "reused": false,
+  "page": "http://localhost:8080/",
+  "fingerprint": "3589c7a661b01bd5",
+  "checkFingerprint": "3589c7a661b01bd5-quick",
+  "asks": [
+    {
+      "ask": "Contacter sur WhatsApp",
+      "id": "contact",
+      "outcome": "go",
+      "legacy": false,
+      "state": "works",
+      "line": "Contacter sur WhatsApp -> go — works"
+    },
+    {
+      "ask": "Voir les prestations",
+      "id": "prestations",
+      "outcome": "show",
+      "legacy": false,
+      "state": "works",
+      "line": "Voir les prestations -> show — works"
+    }
+  ],
+  "fails": [
+    {
+      "check": "credit-wall",
+      "where": "div.couture-page > footer.site-footer \"Outils : Myriams-Fotos\"",
+      "msg": "the footer holds 5 links that credit photographs (5 of them hidden in a closed list): a credit wall; the footer holds one line, and the list of photographers and licences is a page of its own",
+      "fix": "one footer line (\"Photographs via Unsplash and Wikimedia Commons\") linking credits.html; the list is that page: node <skill>/scripts/photos.mjs credits --out <site folder> --write",
+      "widths": [
+        1440
+      ],
+      "from": "consistency",
+      "ids": [
+        "credit-wall"
+      ],
+      "wheres": [
+        "div.couture-page > footer.site-footer \"Outils : Myriams-Fotos\""
+      ]
+    },
+    {
+      "check": "copy-fact",
+      "where": "section#top > div.hero-copy.hero__text > h1 \"Vos envies prennent forme.\"",
+      "msg": "the first screen holds no number, price, date, place, platform or genre",
+      "fix": "put one hard fact on the first screen: a number, a price, a date, the place, the platforms it runs on or a game's genre; take it from the brief, or when the brief has none, a plausible one marked data-assumed and listed in the report (a price, the district)",
+      "widths": [
+        1440
+      ],
+      "from": "consistency",
+      "ids": [
+        "copy-fact"
+      ],
+      "wheres": [
+        "section#top > div.hero-copy.hero__text > h1 \"Vos envies prennent forme.\""
+      ]
+    },
+    {
+      "check": "text-contrast",
+      "where": "section#top > div.hero-copy.hero__text > div.op-leaves > p \"Couture sur mesure, retouches et tenues \"",
+      "msg": "body text in #6d5354 on #fff5f1 reads 6.49:1 (needs 7:1); 2 like it, like \"Une couleur que vous a\"",
+      "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels",
+      "widths": [
+        1440
+      ],
+      "from": "consistency",
+      "ids": [
+        "text-contrast"
+      ],
+      "wheres": [
+        "section#top > div.hero-copy.hero__text > div.op-leaves > p \"Couture sur mesure, retouches et tenues \""
+      ]
+    },
+    {
+      "check": "phone-number",
+      "where": "div.couture-page > header.site-header > a.header-contact \"https://wa.me/237671262483?text=Bonjour%\"",
+      "msg": "a WhatsApp link calls a number in a real dialable format: \"https://wa.me/237671262483?text=Bonjour%\"; a visitor can dial it and reach a stranger (and 2 more like it: section#contact > div > a.contact-button, section#top > div.hero-copy.hero__text > div.op-leaves > a.contact-button)",
+      "fix": "drop the number and its tel: link (a \"Request a call\" form may stand in), unless the brief gives the number",
+      "widths": [
+        1440
+      ],
+      "from": "consistency",
+      "ids": [
+        "phone-number"
+      ],
+      "wheres": [
+        "div.couture-page > header.site-header > a.header-contact \"https://wa.me/237671262483?text=Bonjour%\""
+      ]
+    },
+    {
+      "check": "focus-ring",
+      "where": ".focus\\:outline-hidden:focus",
+      "msg": "\".focus\\:outline-hidden:focus\" in styles.css removes the focus outline and sets nothing in its place",
+      "fix": "keep the kit's :focus-visible ring, or put a change of the same strength (a 2px line in --action) in the rule that removes it",
+      "widths": [
+        1440
+      ],
+      "from": "consistency",
+      "ids": [
+        "focus-ring"
+      ],
+      "wheres": [
+        ".focus\\:outline-hidden:focus"
+      ]
+    },
+    {
+      "check": "focus-ring",
+      "where": ".focus-visible\\:outline-hidden:focus-visible",
+      "msg": "\".focus-visible\\:outline-hidden:focus-visible\" in styles.css removes the focus outline and sets nothing in its place",
+      "fix": "keep the kit's :focus-visible ring, or put a change of the same strength (a 2px line in --action) in the rule that removes it",
+      "widths": [
+        1440
+      ],
+      "from": "consistency",
+      "ids": [
+        "focus-ring"
+      ],
+      "wheres": [
+        ".focus-visible\\:outline-hidden:focus-visible"
+      ]
+    },
+    {
+      "check": "focus-visible",
+      "where": "section#contact > div > a.contact-button \"Parlons de votre projet\"",
+      "msg": "Tab stop 10, a \"Parlons de votre projet\": its focus change is faint: 2.97:1 against the ground, 3:1 needed",
+      "fix": "keep the kit's ring (system.css :focus-visible, 2px in --action, there at once); a control that hides itself shows on focus",
+      "widths": [
+        1440
+      ],
+      "from": "consistency",
+      "ids": [
+        "focus-visible"
+      ],
+      "wheres": [
+        "section#contact > div > a.contact-button \"Parlons de votre projet\""
+      ]
+    },
+    {
+      "check": "container-edges",
+      "where": "div.couture-page \"Aller au contenuceciliecouture.Le savoir\"",
+      "msg": "One <div> sits outside the four allowed page containers, so move it into the header, main, footer or action bar. (SR-6)",
+      "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and a footer of links",
+      "widths": [
+        1440
+      ],
+      "from": "consistency",
+      "ids": [
+        "container-edges"
+      ],
+      "wheres": [
+        "div.couture-page \"Aller au contenuceciliecouture.Le savoir\""
+      ]
+    },
+    {
+      "check": "too-much-text",
+      "where": "#philosophie \"Le style, c’est le vôtre.\" #philosophie p",
+      "msg": "a lead of 20 words in #philosophie \"Le style, c’est le vôtre.\" (18 at most): \"Une couleur que vous aimez. Une coupe dans laquelle vous vou...\"",
+      "fix": "one sentence: what the heading means for the visitor",
+      "widths": [
+        1440
+      ],
+      "from": "consistency",
+      "ids": [
+        "too-much-text"
+      ],
+      "wheres": [
+        "#philosophie \"Le style, c’est le vôtre.\" #philosophie p"
+      ]
+    },
+    {
+      "check": "wordless-screen",
+      "where": "#prestations",
+      "msg": "2 steps in a row with no line of text of 16px or more on the screen, from 1 to 1.5 screens of scroll (walked half a screen a step at 1440, motion on; #prestations at the middle): a screen with a picture and no words reads as dead (r24 Kalkhof f9, Osteria f2, Feld f3)",
+      "fix": "give every screen its line: an opening brings the landing section’s heading in by half its move (openings.js does); a held stage crosses the next beat’s words in as the last leave (never a half or a ground left empty between beats); a full-bleed photograph carries its own line (a statement, a caption at 16px or more); a stub of a picture with nothing beside it is cut, or its section shortened (references/motion.md, Words on every screen)",
+      "widths": [
+        1440
+      ],
+      "from": "consistency",
+      "ids": [
+        "wordless-screen"
+      ],
+      "wheres": [
+        "#prestations"
+      ]
+    },
+    {
+      "check": "fold-cut",
+      "where": "section#prestations > div.op-stage > div.service-content.wrap > h2 \"Une tenue, mille possibilités.\"",
+      "msg": "a 42px line is sliced by the bottom of the first screen (38px of it below the fold)",
+      "fix": "size the hero so the heading ends above the fold, or starts below it",
+      "widths": [
+        390
+      ],
+      "from": "consistency",
+      "ids": [
+        "fold-cut"
+      ],
+      "wheres": [
+        "section#prestations > div.op-stage > div.service-content.wrap > h2 \"Une tenue, mille possibilités.\""
+      ]
+    },
+    {
+      "check": "off-grid",
+      "where": "details#credits-photos > summary \"Photographies d’inspiration\"",
+      "msg": "left edge at 42px, 14px off a common edge of its section at 28px (3 elements, like span)",
+      "fix": "move it onto the page margin, or the column edge its section uses",
+      "widths": [
+        390
+      ],
+      "from": "consistency",
+      "ids": [
+        "off-grid"
+      ],
+      "wheres": [
+        "details#credits-photos > summary \"Photographies d’inspiration\""
+      ]
+    },
+    {
+      "check": "text-contrast",
+      "where": "section#top > div.hero-copy.hero__text > div > p \"Couture sur mesure, retouches et tenues \"",
+      "msg": "body text in #6d5354 on #fff5f1 reads 6.49:1 (needs 7:1); 2 like it, like \"Une couleur que vous a\"",
+      "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels",
+      "widths": [
+        390
+      ],
+      "from": "consistency",
+      "ids": [
+        "text-contrast"
+      ],
+      "wheres": [
+        "section#top > div.hero-copy.hero__text > div > p \"Couture sur mesure, retouches et tenues \""
+      ]
+    },
+    {
+      "check": "still-wrong",
+      "where": "fabric-colours h2",
+      "msg": "content is hidden without script",
+      "fix": "",
+      "widths": [
+        390
+      ],
+      "from": "consistency",
+      "ids": [
+        "still-wrong"
+      ],
+      "wheres": [
+        "fabric-colours h2"
+      ]
+    },
+    {
+      "check": "still-wrong",
+      "where": "personal-style h2",
+      "msg": "content is hidden without script",
+      "fix": "",
+      "widths": [
+        390
+      ],
+      "from": "consistency",
+      "ids": [
+        "still-wrong"
+      ],
+      "wheres": [
+        "personal-style h2"
+      ]
+    },
+    {
+      "check": "off-viewport",
+      "where": "(the page)",
+      "msg": "the page is 796px wide on a 768px screen and scrolls sideways",
+      "fix": "keep it inside the screen at this width: let it shrink, wrap or stack",
+      "widths": [
+        768
+      ],
+      "from": "consistency",
+      "ids": [
+        "off-viewport"
+      ],
+      "wheres": [
+        "(the page)"
+      ]
+    },
+    {
+      "check": "blank-screen",
+      "where": "section#prestations",
+      "msg": "its first screen (y 96 to 996) shows nothing after 0.9 s on screen",
+      "fix": "make what is in that screen show: a reveal or a moment that never ends hides it, or a moment sits on the wrong element (moment-target)",
+      "widths": [
+        1440
+      ],
+      "from": "layout",
+      "ids": [
+        "blank-screen"
+      ],
+      "wheres": [
+        "section#prestations"
+      ]
+    },
+    {
+      "check": "copy-story",
+      "msg": "Missing story beats for work-path: price — price or plan",
+      "fix": "On each spine line write beat: <id> | section: #id (the H1 line: the id of the hero section or of <main>; every other line: the id of its <section>). Short: quotes the client asking for a small page. (references/copy-tells.md)",
+      "widths": [],
+      "from": "copy",
+      "where": "copy x1: \"price\"",
+      "exact": true,
+      "ids": [
+        "copy-story"
+      ],
+      "wheres": [
+        "copy x1: \"price\""
+      ]
+    },
+    {
+      "check": "deal-drift",
+      "where": "nav nav-corners",
+      "msg": "The plan in .taste-skill/plan.json (the deal of 2026-12-24 05:02, seed 01588c498adeab8d) requires nav nav-corners and the page shows none, so apply nav-corners from the plan to the nav.",
+      "fix": "use the dealt nav on the page: the PLAN printed with seed 01588c498adeab8d (start.mjs plan prints it again with the same inputs; a run with other inputs or --redeal replaced the earlier deal)",
+      "widths": [],
+      "ids": [
+        "deal-drift"
+      ],
+      "wheres": [
+        "nav nav-corners"
+      ]
+    },
+    {
+      "check": "deal-drift",
+      "where": "footer footer-dark",
+      "msg": "The plan in .taste-skill/plan.json (the deal of 2026-12-24 05:02, seed 01588c498adeab8d) requires footer footer-dark and the page shows footer-columns, so apply footer-dark from the plan to the footer.",
+      "fix": "use the dealt footer on the page: the PLAN printed with seed 01588c498adeab8d (start.mjs plan prints it again with the same inputs; a run with other inputs or --redeal replaced the earlier deal)",
+      "widths": [],
+      "ids": [
+        "deal-drift"
+      ],
+      "wheres": [
+        "footer footer-dark"
+      ]
+    },
+    {
+      "check": "deal-drift",
+      "where": "close close-split",
+      "msg": "The plan in .taste-skill/plan.json (the deal of 2026-12-24 05:02, seed 01588c498adeab8d) requires close close-split and the page shows none, so apply close-split from the plan to the close.",
+      "fix": "use the dealt close on the page: the PLAN printed with seed 01588c498adeab8d (start.mjs plan prints it again with the same inputs; a run with other inputs or --redeal replaced the earlier deal)",
+      "widths": [],
+      "ids": [
+        "deal-drift"
+      ],
+      "wheres": [
+        "close close-split"
+      ]
+    },
+    {
+      "check": "deal-drift",
+      "where": "buttons solid",
+      "msg": "The plan in .taste-skill/plan.json (the deal of 2026-12-24 05:02, seed 01588c498adeab8d) requires buttons solid and the page shows none, so apply solid from the plan to the buttons.",
+      "fix": "use the dealt buttons on the page: the PLAN printed with seed 01588c498adeab8d (start.mjs plan prints it again with the same inputs; a run with other inputs or --redeal replaced the earlier deal)",
+      "widths": [],
+      "ids": [
+        "deal-drift"
+      ],
+      "wheres": [
+        "buttons solid"
+      ]
+    },
+    {
+      "check": "deal-drift",
+      "where": "mark stack",
+      "msg": "The plan in .taste-skill/plan.json (the deal of 2026-12-24 05:02, seed 01588c498adeab8d) requires mark stack and the page shows none, so apply stack from the plan to the mark.",
+      "fix": "use the dealt mark on the page: the PLAN printed with seed 01588c498adeab8d (start.mjs plan prints it again with the same inputs; a run with other inputs or --redeal replaced the earlier deal)",
+      "widths": [],
+      "ids": [
+        "deal-drift"
+      ],
+      "wheres": [
+        "mark stack"
+      ]
+    },
+    {
+      "check": "deal-drift",
+      "where": "heading reveal data-heading-reveal=\"none\" on <html>",
+      "msg": "The plan in .taste-skill/plan.json (the deal of 2026-12-24 05:02, seed 01588c498adeab8d) requires heading reveal data-heading-reveal=\"none\" on <html> and the page shows no data-heading-reveal, so apply data-heading-reveal=\"none\" on <html> from the plan to the heading reveal.",
+      "fix": "use the dealt heading reveal on the page: the PLAN printed with seed 01588c498adeab8d (start.mjs plan prints it again with the same inputs; a run with other inputs or --redeal replaced the earlier deal)",
+      "widths": [],
+      "ids": [
+        "deal-drift"
+      ],
+      "wheres": [
+        "heading reveal data-heading-reveal=\"none\" on <html>"
+      ]
+    },
+    {
+      "check": "deal-drift",
+      "where": "palette blush-sage-slate",
+      "msg": "The plan in .taste-skill/plan.json (the deal of 2026-12-24 05:02, seed 01588c498adeab8d) requires palette blush-sage-slate and the page shows oklch(0.976 0.012 45), oklch(0.28 0.061 11), oklch(0.48 0.17 15), so apply blush-sage-slate from the plan to the palette.",
+      "fix": "use the dealt palette on the page: the PLAN printed with seed 01588c498adeab8d (start.mjs plan prints it again with the same inputs; a run with other inputs or --redeal replaced the earlier deal)",
+      "widths": [],
+      "ids": [
+        "deal-drift"
+      ],
+      "wheres": [
+        "palette blush-sage-slate"
+      ]
+    },
+    {
+      "check": "idea-generic",
+      "where": "section#prestations",
+      "msg": "#prestations is called own in the plan, and the page builds it as three-card-row (the common form on 26% of studied sites)",
+      "fix": "build the own idea the row names, or keep the common form with \"Unlike: #prestations | <what makes yours unlike it>\" in .taste-skill/idea.md and run idea-check.mjs again",
+      "widths": [],
+      "ids": [
+        "idea-generic"
+      ],
+      "wheres": [
+        "section#prestations"
+      ]
+    }
+  ],
+  "warns": [
+    {
+      "check": "split-run",
+      "where": "contact",
+      "msg": "Three consecutive split layouts.",
+      "fix": "",
+      "widths": [
+        1440
+      ],
+      "from": "consistency",
+      "wheres": [
+        "contact"
+      ]
+    },
+    {
+      "check": "copy-buttons",
+      "where": "section#top > div.hero-copy.hero__text > div.op-leaves > a.contact-button \"Parlons de votre projet\"",
+      "msg": "\"Parlons de votre projet\" does not start with a verb (book, buy, try, start, get, see...)",
+      "fix": "label buttons with a verb and what the visitor gets (\"Book a room\", \"Start free trial\")",
+      "widths": [
+        1440
+      ],
+      "from": "consistency",
+      "wheres": [
+        "section#top > div.hero-copy.hero__text > div.op-leaves > a.contact-button \"Parlons de votre projet\""
+      ]
+    },
+    {
+      "check": "busy-ground",
+      "where": "section#prestations > div.op-stage > div.service-content.wrap > h2 \"Une tenue, mille possibilités.\"",
+      "msg": "text over a busy part of a picture (its luminance varies by 0.27 under the words) (inside a held section or scroll scene, whose motion --quick does not check) (and 3 more like it: \"Créer à votre mesure\", \"Faire durer vos vêtement\", \"Habiller vos beaux momen\")",
+      "fix": "move the text to a calm part of the picture, or put it on a panel",
+      "widths": [
+        1440
+      ],
+      "from": "consistency",
+      "wheres": [
+        "section#prestations > div.op-stage > div.service-content.wrap > h2 \"Une tenue, mille possibilités.\""
+      ]
+    },
+    {
+      "check": "links",
+      "where": "div.couture-page > footer.site-footer > a:nth-of-type(2) \"Crédits photos\"",
+      "msg": "\"Crédits photos\" goes to #credits-photos, a closed answer that stays shut when the link is followed",
+      "fix": "open the target when its hash is followed (details.open = true on hashchange), or link to the section",
+      "widths": [
+        1440
+      ],
+      "from": "consistency",
+      "wheres": [
+        "div.couture-page > footer.site-footer > a:nth-of-type(2) \"Crédits photos\""
+      ]
+    },
+    {
+      "check": "photo-set",
+      "where": "section#top > figure.hero-photo.hero__media > img \"cecilie-outils.webp\"",
+      "msg": "2 photographs in more than one look: saturation from 0.35 to 0.93; the odd one out is cecilie-outils.webp",
+      "fix": "grade the photographs into the plan’s one light with photos.mjs grade --out <site folder> (fetch runs it), then recheck light, colour and warmth",
+      "widths": [
+        1440
+      ],
+      "from": "consistency",
+      "wheres": [
+        "section#top > figure.hero-photo.hero__media > img \"cecilie-outils.webp\""
+      ]
+    },
+    {
+      "check": "picture-sparse",
+      "where": "(the page)",
+      "msg": "5 of 8 screens have no subject at least 48 × 40px.",
+      "fix": "Show the subject of a section with a different view of the actual work.",
+      "widths": [
+        1440
+      ],
+      "from": "consistency",
+      "wheres": [
+        "(the page)"
+      ]
+    },
+    {
+      "check": "accent-wide",
+      "where": "(the page)",
+      "msg": "1.23% of the page matches the accent outside its main buttons.",
+      "fix": "Keep the accent on actions, links, focus and one small mark.",
+      "widths": [
+        1440,
+        390
+      ],
+      "from": "consistency",
+      "wheres": [
+        "(the page)"
+      ]
+    },
+    {
+      "check": "share-meta",
+      "where": "head",
+      "msg": "the head lacks og:image, theme-color: a shared link shows no picture or title of its own",
+      "fix": "copy the head block of starter.html: og tags, twitter:card, the icon and theme-color (references/system.md, Head)",
+      "widths": [
+        1440
+      ],
+      "from": "consistency",
+      "wheres": [
+        "head"
+      ]
+    },
+    {
+      "check": "scene-flat",
+      "where": "(the page)",
+      "msg": "0 of the 5 sections after the hero have one thing that holds the screen (a picture, film, canvas or product view over 35% of 1440 x 900 at some scroll position, or a display line of 5vw over half the width); 2 at least on a page of five sections or more. The largest in the others: #prestations 0%, #approche 34%, #inspirations 0%, #philosophie 0%, #contact 0%",
+      "fix": "build the plan's scenes: in two sections after the hero let one thing hold the screen (a photograph in the grid at 8 of 12 columns or wider, the product or the app's screen large, or the plan's display line), with few words beside it; boxed panels only where the page is practical (a form, prices, questions, hours)",
+      "widths": [
+        1440
+      ],
+      "from": "consistency",
+      "wheres": [
+        "(the page)"
+      ]
+    },
+    {
+      "check": "slab",
+      "where": "#contact",
+      "msg": "#contact paints its own pale ground #ffe0e1 between the ground #fff5f1, a colour none of the page's grounds (#fff5f1) has: a pale panel dropped into the page",
+      "fix": "let the section stand on the page's ground or a ground of the colour idea (data-ground with a palette token): a practical scene takes it by itself (scene.css); a panel is a small step off its ground (var(--surface), var(--card)), never white on cream, dark or brand colour. A page that keeps it says why in the report",
+      "widths": [
+        1440
+      ],
+      "from": "consistency",
+      "wheres": [
+        "#contact"
+      ]
+    },
+    {
+      "check": "void-screen",
+      "where": "(the page)",
+      "msg": "2 scroll steps at 1440 where pictures, canvases and text cover under 15% of the screen and no text reaches 4.5vw: at 5.5 screens (8%), 6 screens (13%)",
+      "fix": "let something own that screen: the scene’s picture larger or held, the statement at its size, or less scroll there (a shorter hold, less padding)",
+      "widths": [
+        1440
+      ],
+      "from": "consistency",
+      "wheres": [
+        "(the page)"
+      ]
+    },
+    {
+      "check": "heading-slide",
+      "where": "#approche h3 \"Les bons détails\"",
+      "msg": "\"Les bons détails\" slides across the screen from x 652 to 202 at y 782 between 3 and 3.5 screens of scroll: the same words read as a second heading (r25 Feld f3-5: \"For readers and children\" three times); one heading in one place",
+      "fix": "keep a heading in one place: a statement that becomes a picture’s heading stays where it stands while the picture opens behind it (the thumbnail scene does so by default; its settle \"left\" option slides it), never centred, then flush left, then cut under the nav",
+      "widths": [
+        1440
+      ],
+      "from": "consistency",
+      "wheres": [
+        "#approche h3 \"Les bons détails\""
+      ]
+    },
+    {
+      "check": "tap-size",
+      "where": "div.couture-page > header.site-header > a.wordmark \"cecilie couture .\"",
+      "msg": "a 142x35px tap target: under the 44px a phone needs",
+      "fix": "make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box",
+      "widths": [
+        390,
+        320
+      ],
+      "from": "consistency",
+      "wheres": [
+        "div.couture-page > header.site-header > a.wordmark \"cecilie couture .\"",
+        "div.couture-page > footer.site-footer > a.wordmark \"cecilie couture .\"",
+        "div.couture-page > footer.site-footer > a:nth-of-type(2) \"Crédits photos\""
+      ]
+    },
+    {
+      "check": "photo-crop",
+      "where": "section#prestations > div.op-stage > figure.op-full > img \"img: Outils de couture, photographie d’i\"",
+      "msg": "cecilie-outils.webp: the phone frame shows about 30% of the source image",
+      "fix": "check the subject at this width; give the picture a phone crop in <picture> or a frame closer to its shape",
+      "widths": [
+        390
+      ],
+      "from": "consistency",
+      "wheres": [
+        "section#prestations > div.op-stage > figure.op-full > img \"img: Outils de couture, photographie d’i\""
+      ]
+    },
+    {
+      "check": "photo-sharp",
+      "where": "section#prestations > div.op-stage > figure.op-full > img \"img: Outils de couture, photographie d’i\"",
+      "msg": "cecilie-outils.webp: the largest file offered gives 1.4 file pixels per CSS pixel in a 390x844 frame, so a phone screen at 2x or 3x shows it soft",
+      "fix": "offer a file at least twice as wide as the picture is shown on a phone (a larger srcset entry, or a phone crop in <picture> at twice its width)",
+      "widths": [
+        390
+      ],
+      "from": "consistency",
+      "wheres": [
+        "section#prestations > div.op-stage > figure.op-full > img \"img: Outils de couture, photographie d’i\""
+      ]
+    },
+    {
+      "check": "photo-weight",
+      "where": "div.ar-sideways__row > article.ar-panel:nth-of-type(1) > figure.ar-plate > img \"cecilie-tissus.webp\"",
+      "msg": "a photograph is 3x or more wider than drawn on the phone, with no srcset: cecilie-tissus.webp is 1200px (161 KB, lazy) for a 335px frame; on a phone it arrives late and its frame shows only its ground until then",
+      "fix": "give each photograph srcset and sizes (a 800px and a 1600px file), or a smaller file: the frame never shows empty",
+      "widths": [
+        390
+      ],
+      "from": "consistency",
+      "wheres": [
+        "div.ar-sideways__row > article.ar-panel:nth-of-type(1) > figure.ar-plate > img \"cecilie-tissus.webp\""
+      ]
+    },
+    {
+      "check": "hero-maxchars",
+      "where": "#top section.hero.hero--split \"Vos enviesprennent forme. what t\"",
+      "msg": "With a test headline of 45 characters, the hero starts at y 96px, so remove the gap above it to start by y 1.5px.",
+      "fix": "shorten the h1 or give the hero room for the longest headline",
+      "widths": [
+        1440
+      ],
+      "from": "layout",
+      "wheres": [
+        "#top section.hero.hero--split \"Vos enviesprennent forme. what t\""
+      ]
+    },
+    {
+      "check": "copy-story",
+      "msg": ".taste-skill/copy.md: the spine has 6 headings, the draft 5 H2 lines (5 out of order or reworded)",
+      "fix": "keep one order: the spine is the draft's H2 lines, the close included, in the order the page takes them (references/copy-tells.md)",
+      "widths": [],
+      "from": "copy",
+      "where": "copy x4: \"1: spine \"beat: centr...\", \"2: spine \"beat: first...\", \"3: spine \"b...",
+      "exact": false,
+      "wheres": [
+        "copy x4: \"1: spine \"beat: centr...\", \"2: spine \"beat: first...\", \"3: spine \"b...",
+        "copy x6: \"\"beat: central-view\" ...\", \"\"beat: first-step\" jo...\", \"\"beat: next..."
+      ]
+    },
+    {
+      "check": "big-beat",
+      "where": "#approche",
+      "msg": "the plan's big moment (architecture sideways-chapter on #approche) names no beat of the story work-path (\"turn\" is none of its beats), so it moves only to be seen",
+      "fix": "make the big moment the story's turn (turn on #approche, a steps): write Turn: #<id> | <kind> | <what changes> in .taste-skill/copy.md and run start.mjs plan --redeal (references/story.md, The turn)",
+      "widths": [],
+      "wheres": [
+        "#approche"
+      ]
+    },
+    {
+      "check": "photo-product",
+      "where": "section#prestations \"Créer à votre mesure\"",
+      "msg": "the heading names mesure (a product on the fact sheet); the section's picture identifies \"Outils de couture, photographie d’inspiration outils de couture\"",
+      "fix": "show the mesure in a photograph, drawing or working view and name it in the accessible description",
+      "widths": [],
+      "wheres": [
+        "section#prestations \"Créer à votre mesure\""
+      ]
+    }
+  ],
+  "crashed": [],
+  "seconds": {
+    "consistency": 216,
+    "layout": 17
+  },
+  "composed": {
+    "ids": [
+      "top",
+      "prestations",
+      "approche",
+      "approche-h",
+      "inspirations",
+      "philosophie",
+      "contact"
+    ],
+    "names": [],
+    "scenes": [
+      {
+        "id": "top",
+        "tag": "section",
+        "scene": "split",
+        "big": null,
+        "ar": false,
+        "signature": false
+      },
+      {
+        "id": "prestations",
+        "tag": "section",
+        "scene": "bleed",
+        "big": null,
+        "ar": false,
+        "signature": false
+      },
+      {
+        "id": "approche",
+        "tag": "section",
+        "scene": "quiet",
+        "big": null,
+        "ar": true,
+        "signature": true
+      },
+      {
+        "id": "inspirations",
+        "tag": "section",
+        "scene": "object",
+        "big": null,
+        "ar": false,
+        "signature": false
+      },
+      {
+        "id": "philosophie",
+        "tag": "section",
+        "scene": "display",
+        "big": null,
+        "ar": false,
+        "signature": false
+      },
+      {
+        "id": "contact",
+        "tag": "section",
+        "scene": "quiet",
+        "big": null,
+        "ar": false,
+        "signature": false
+      }
+    ],
+    "hero": true,
+    "unnamed": 0
+  },
+  "licensed": [
+    {
+      "check": "no-visual",
+      "where": "section#prestations",
+      "widths": [
+        1440
+      ],
+      "from": "consistency"
+    },
+    {
+      "check": "no-visual",
+      "where": "section#inspirations",
+      "widths": [
+        1440
+      ],
+      "from": "consistency"
+    },
+    {
+      "check": "no-visual",
+      "where": "section#philosophie",
+      "widths": [
+        1440
+      ],
+      "from": "consistency"
+    },
+    {
+      "check": "text-only",
+      "where": "section#contact",
+      "widths": [
+        1440
+      ],
+      "from": "consistency"
+    },
+    {
+      "check": "half-empty",
+      "where": "#philosophie",
+      "widths": [
+        1440
+      ],
+      "from": "consistency"
+    },
+    {
+      "check": "empty-area",
+      "where": "section#top",
+      "widths": [
+        1440
+      ],
+      "from": "consistency"
+    },
+    {
+      "check": "empty-area",
+      "where": "section#inspirations",
+      "widths": [
+        1440
+      ],
+      "from": "consistency"
+    },
+    {
+      "check": "container-edges",
+      "where": "section#top",
+      "widths": [
+        1440
+      ],
+      "from": "consistency"
+    },
+    {
+      "check": "container-edges",
+      "where": "section#top",
+      "widths": [
+        1440
+      ],
+      "from": "consistency"
+    },
+    {
+      "check": "container-edges",
+      "where": "section#prestations",
+      "widths": [
+        1440
+      ],
+      "from": "consistency"
+    },
+    {
+      "check": "container-edges",
+      "where": "div.ar-sideways__row > article.ar-panel.was-on:nth-of-type(2) > figure.ar-plate > img",
+      "widths": [
+        1440
+      ],
+      "from": "consistency"
+    },
+    {
+      "check": "container-edges",
+      "where": "div.ar-sideways__pin > div.ar-sideways__row > article.ar-panel.was-on:nth-of-type(2) > figure.ar-plate",
+      "widths": [
+        1440
+      ],
+      "from": "consistency"
+    },
+    {
+      "check": "container-edges",
+      "where": "section#top > div.hero-copy.hero__text > h1",
+      "widths": [
+        1440
+      ],
+      "from": "consistency"
+    },
+    {
+      "check": "no-visual",
+      "where": "section#top",
+      "widths": [
+        390
+      ],
+      "from": "consistency"
+    },
+    {
+      "check": "no-visual",
+      "where": "section#inspirations",
+      "widths": [
+        390
+      ],
+      "from": "consistency"
+    },
+    {
+      "check": "no-visual",
+      "where": "section#philosophie",
+      "widths": [
+        390
+      ],
+      "from": "consistency"
+    },
+    {
+      "check": "text-only",
+      "where": "section#contact",
+      "widths": [
+        390
+      ],
+      "from": "consistency"
+    },
+    {
+      "check": "heading-scale",
+      "where": "section#prestations > div.op-stage > div.service-content.wrap > h2",
+      "widths": [
+        390
+      ],
+      "from": "consistency"
+    },
+    {
+      "check": "empty-area",
+      "where": "section#inspirations",
+      "widths": [
+        390
+      ],
+      "from": "consistency"
+    },
+    {
+      "check": "hero-fold",
+      "where": "#top section.hero.hero--split \"Vos enviesprennent forme.Couture\"",
+      "widths": [
+        1440
+      ],
+      "from": "layout"
+    }
+  ],
+  "report": [
+    {
+      "check": "assumed",
+      "where": "section#approche \"Déroulement proposé à confirmer\"",
+      "msg": "1 fact marked as assumed, for the report: \"Déroulement proposé à confirmer\"",
+      "fix": "list each assumed fact in the report for the client to confirm, or take it from the brief",
+      "widths": [
+        1440
+      ],
+      "from": "consistency"
+    }
+  ],
+  "quiet": [
+    {
+      "check": "cta",
+      "where": "section#prestations \"Une tenue,mille possibilités.\"",
+      "msg": "a section over 1.5 screens long with no link or button in it",
+      "fix": "add the action: a button in the hero, one on every priced item, one in the closing section",
+      "widths": [
+        1440
+      ],
+      "from": "consistency"
+    },
+    {
+      "check": "cta",
+      "where": "section#approche \"Tout commence par une envie.\"",
+      "msg": "a section over 1.5 screens long with no link or button in it",
+      "fix": "add the action: a button in the hero, one on every priced item, one in the closing section",
+      "widths": [
+        1440,
+        390
+      ],
+      "from": "consistency"
+    },
+    {
+      "check": "copy-actions",
+      "where": "(the page)",
+      "msg": "the main action \"Contacter sur WhatsApp\" does not read word for word the same in the nav or hero and the closing section",
+      "fix": "few actions, one wording: at most 2 in the hero, the main action word for word in nav, hero and close",
+      "widths": [
+        1440
+      ],
+      "from": "consistency"
+    }
+  ],
+  "open": [
+    {
+      "check": "credit-wall",
+      "where": "div.couture-page > footer.site-footer \"Outils : Myriams-Fotos\"",
+      "msg": "the footer holds 5 links that credit photographs (5 of them hidden in a closed list): a credit wall; the footer holds one line, and the list of photographers and licences is a page of its own",
+      "fix": "one footer line (\"Photographs via Unsplash and Wikimedia Commons\") linking credits.html; the list is that page: node <skill>/scripts/photos.mjs credits --out <site folder> --write",
+      "widths": [
+        1440
+      ],
+      "from": "consistency",
+      "ids": [
+        "credit-wall"
+      ],
+      "wheres": [
+        "div.couture-page > footer.site-footer \"Outils : Myriams-Fotos\""
+      ]
+    },
+    {
+      "check": "copy-fact",
+      "where": "section#top > div.hero-copy.hero__text > h1 \"Vos envies prennent forme.\"",
+      "msg": "the first screen holds no number, price, date, place, platform or genre",
+      "fix": "put one hard fact on the first screen: a number, a price, a date, the place, the platforms it runs on or a game's genre; take it from the brief, or when the brief has none, a plausible one marked data-assumed and listed in the report (a price, the district)",
+      "widths": [
+        1440
+      ],
+      "from": "consistency",
+      "ids": [
+        "copy-fact"
+      ],
+      "wheres": [
+        "section#top > div.hero-copy.hero__text > h1 \"Vos envies prennent forme.\""
+      ]
+    },
+    {
+      "check": "text-contrast",
+      "where": "section#top > div.hero-copy.hero__text > div.op-leaves > p \"Couture sur mesure, retouches et tenues \"",
+      "msg": "body text in #6d5354 on #fff5f1 reads 6.49:1 (needs 7:1); 2 like it, like \"Une couleur que vous a\"",
+      "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels",
+      "widths": [
+        1440
+      ],
+      "from": "consistency",
+      "ids": [
+        "text-contrast"
+      ],
+      "wheres": [
+        "section#top > div.hero-copy.hero__text > div.op-leaves > p \"Couture sur mesure, retouches et tenues \""
+      ]
+    },
+    {
+      "check": "phone-number",
+      "where": "div.couture-page > header.site-header > a.header-contact \"https://wa.me/237671262483?text=Bonjour%\"",
+      "msg": "a WhatsApp link calls a number in a real dialable format: \"https://wa.me/237671262483?text=Bonjour%\"; a visitor can dial it and reach a stranger (and 2 more like it: section#contact > div > a.contact-button, section#top > div.hero-copy.hero__text > div.op-leaves > a.contact-button)",
+      "fix": "drop the number and its tel: link (a \"Request a call\" form may stand in), unless the brief gives the number",
+      "widths": [
+        1440
+      ],
+      "from": "consistency",
+      "ids": [
+        "phone-number"
+      ],
+      "wheres": [
+        "div.couture-page > header.site-header > a.header-contact \"https://wa.me/237671262483?text=Bonjour%\""
+      ]
+    },
+    {
+      "check": "focus-ring",
+      "where": ".focus\\:outline-hidden:focus",
+      "msg": "\".focus\\:outline-hidden:focus\" in styles.css removes the focus outline and sets nothing in its place",
+      "fix": "keep the kit's :focus-visible ring, or put a change of the same strength (a 2px line in --action) in the rule that removes it",
+      "widths": [
+        1440
+      ],
+      "from": "consistency",
+      "ids": [
+        "focus-ring"
+      ],
+      "wheres": [
+        ".focus\\:outline-hidden:focus"
+      ]
+    },
+    {
+      "check": "focus-ring",
+      "where": ".focus-visible\\:outline-hidden:focus-visible",
+      "msg": "\".focus-visible\\:outline-hidden:focus-visible\" in styles.css removes the focus outline and sets nothing in its place",
+      "fix": "keep the kit's :focus-visible ring, or put a change of the same strength (a 2px line in --action) in the rule that removes it",
+      "widths": [
+        1440
+      ],
+      "from": "consistency",
+      "ids": [
+        "focus-ring"
+      ],
+      "wheres": [
+        ".focus-visible\\:outline-hidden:focus-visible"
+      ]
+    },
+    {
+      "check": "focus-visible",
+      "where": "section#contact > div > a.contact-button \"Parlons de votre projet\"",
+      "msg": "Tab stop 10, a \"Parlons de votre projet\": its focus change is faint: 2.97:1 against the ground, 3:1 needed",
+      "fix": "keep the kit's ring (system.css :focus-visible, 2px in --action, there at once); a control that hides itself shows on focus",
+      "widths": [
+        1440
+      ],
+      "from": "consistency",
+      "ids": [
+        "focus-visible"
+      ],
+      "wheres": [
+        "section#contact > div > a.contact-button \"Parlons de votre projet\""
+      ]
+    },
+    {
+      "check": "container-edges",
+      "where": "div.couture-page \"Aller au contenuceciliecouture.Le savoir\"",
+      "msg": "One <div> sits outside the four allowed page containers, so move it into the header, main, footer or action bar. (SR-6)",
+      "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and a footer of links",
+      "widths": [
+        1440
+      ],
+      "from": "consistency",
+      "ids": [
+        "container-edges"
+      ],
+      "wheres": [
+        "div.couture-page \"Aller au contenuceciliecouture.Le savoir\""
+      ]
+    },
+    {
+      "check": "too-much-text",
+      "where": "#philosophie \"Le style, c’est le vôtre.\" #philosophie p",
+      "msg": "a lead of 20 words in #philosophie \"Le style, c’est le vôtre.\" (18 at most): \"Une couleur que vous aimez. Une coupe dans laquelle vous vou...\"",
+      "fix": "one sentence: what the heading means for the visitor",
+      "widths": [
+        1440
+      ],
+      "from": "consistency",
+      "ids": [
+        "too-much-text"
+      ],
+      "wheres": [
+        "#philosophie \"Le style, c’est le vôtre.\" #philosophie p"
+      ]
+    },
+    {
+      "check": "wordless-screen",
+      "where": "#prestations",
+      "msg": "2 steps in a row with no line of text of 16px or more on the screen, from 1 to 1.5 screens of scroll (walked half a screen a step at 1440, motion on; #prestations at the middle): a screen with a picture and no words reads as dead (r24 Kalkhof f9, Osteria f2, Feld f3)",
+      "fix": "give every screen its line: an opening brings the landing section’s heading in by half its move (openings.js does); a held stage crosses the next beat’s words in as the last leave (never a half or a ground left empty between beats); a full-bleed photograph carries its own line (a statement, a caption at 16px or more); a stub of a picture with nothing beside it is cut, or its section shortened (references/motion.md, Words on every screen)",
+      "widths": [
+        1440
+      ],
+      "from": "consistency",
+      "ids": [
+        "wordless-screen"
+      ],
+      "wheres": [
+        "#prestations"
+      ]
+    },
+    {
+      "check": "fold-cut",
+      "where": "section#prestations > div.op-stage > div.service-content.wrap > h2 \"Une tenue, mille possibilités.\"",
+      "msg": "a 42px line is sliced by the bottom of the first screen (38px of it below the fold)",
+      "fix": "size the hero so the heading ends above the fold, or starts below it",
+      "widths": [
+        390
+      ],
+      "from": "consistency",
+      "ids": [
+        "fold-cut"
+      ],
+      "wheres": [
+        "section#prestations > div.op-stage > div.service-content.wrap > h2 \"Une tenue, mille possibilités.\""
+      ]
+    },
+    {
+      "check": "off-grid",
+      "where": "details#credits-photos > summary \"Photographies d’inspiration\"",
+      "msg": "left edge at 42px, 14px off a common edge of its section at 28px (3 elements, like span)",
+      "fix": "move it onto the page margin, or the column edge its section uses",
+      "widths": [
+        390
+      ],
+      "from": "consistency",
+      "ids": [
+        "off-grid"
+      ],
+      "wheres": [
+        "details#credits-photos > summary \"Photographies d’inspiration\""
+      ]
+    },
+    {
+      "check": "text-contrast",
+      "where": "section#top > div.hero-copy.hero__text > div > p \"Couture sur mesure, retouches et tenues \"",
+      "msg": "body text in #6d5354 on #fff5f1 reads 6.49:1 (needs 7:1); 2 like it, like \"Une couleur que vous a\"",
+      "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels",
+      "widths": [
+        390
+      ],
+      "from": "consistency",
+      "ids": [
+        "text-contrast"
+      ],
+      "wheres": [
+        "section#top > div.hero-copy.hero__text > div > p \"Couture sur mesure, retouches et tenues \""
+      ]
+    },
+    {
+      "check": "still-wrong",
+      "where": "fabric-colours h2",
+      "msg": "content is hidden without script",
+      "fix": "",
+      "widths": [
+        390
+      ],
+      "from": "consistency",
+      "ids": [
+        "still-wrong"
+      ],
+      "wheres": [
+        "fabric-colours h2"
+      ]
+    },
+    {
+      "check": "still-wrong",
+      "where": "personal-style h2",
+      "msg": "content is hidden without script",
+      "fix": "",
+      "widths": [
+        390
+      ],
+      "from": "consistency",
+      "ids": [
+        "still-wrong"
+      ],
+      "wheres": [
+        "personal-style h2"
+      ]
+    },
+    {
+      "check": "off-viewport",
+      "where": "(the page)",
+      "msg": "the page is 796px wide on a 768px screen and scrolls sideways",
+      "fix": "keep it inside the screen at this width: let it shrink, wrap or stack",
+      "widths": [
+        768
+      ],
+      "from": "consistency",
+      "ids": [
+        "off-viewport"
+      ],
+      "wheres": [
+        "(the page)"
+      ]
+    },
+    {
+      "check": "blank-screen",
+      "where": "section#prestations",
+      "msg": "its first screen (y 96 to 996) shows nothing after 0.9 s on screen",
+      "fix": "make what is in that screen show: a reveal or a moment that never ends hides it, or a moment sits on the wrong element (moment-target)",
+      "widths": [
+        1440
+      ],
+      "from": "layout",
+      "ids": [
+        "blank-screen"
+      ],
+      "wheres": [
+        "section#prestations"
+      ]
+    },
+    {
+      "check": "copy-story",
+      "msg": "Missing story beats for work-path: price — price or plan",
+      "fix": "On each spine line write beat: <id> | section: #id (the H1 line: the id of the hero section or of <main>; every other line: the id of its <section>). Short: quotes the client asking for a small page. (references/copy-tells.md)",
+      "widths": [],
+      "from": "copy",
+      "where": "copy x1: \"price\"",
+      "exact": true,
+      "ids": [
+        "copy-story"
+      ],
+      "wheres": [
+        "copy x1: \"price\""
+      ]
+    },
+    {
+      "check": "deal-drift",
+      "where": "nav nav-corners",
+      "msg": "The plan in .taste-skill/plan.json (the deal of 2026-12-24 05:02, seed 01588c498adeab8d) requires nav nav-corners and the page shows none, so apply nav-corners from the plan to the nav.",
+      "fix": "use the dealt nav on the page: the PLAN printed with seed 01588c498adeab8d (start.mjs plan prints it again with the same inputs; a run with other inputs or --redeal replaced the earlier deal)",
+      "widths": [],
+      "ids": [
+        "deal-drift"
+      ],
+      "wheres": [
+        "nav nav-corners"
+      ]
+    },
+    {
+      "check": "deal-drift",
+      "where": "footer footer-dark",
+      "msg": "The plan in .taste-skill/plan.json (the deal of 2026-12-24 05:02, seed 01588c498adeab8d) requires footer footer-dark and the page shows footer-columns, so apply footer-dark from the plan to the footer.",
+      "fix": "use the dealt footer on the page: the PLAN printed with seed 01588c498adeab8d (start.mjs plan prints it again with the same inputs; a run with other inputs or --redeal replaced the earlier deal)",
+      "widths": [],
+      "ids": [
+        "deal-drift"
+      ],
+      "wheres": [
+        "footer footer-dark"
+      ]
+    },
+    {
+      "check": "deal-drift",
+      "where": "close close-split",
+      "msg": "The plan in .taste-skill/plan.json (the deal of 2026-12-24 05:02, seed 01588c498adeab8d) requires close close-split and the page shows none, so apply close-split from the plan to the close.",
+      "fix": "use the dealt close on the page: the PLAN printed with seed 01588c498adeab8d (start.mjs plan prints it again with the same inputs; a run with other inputs or --redeal replaced the earlier deal)",
+      "widths": [],
+      "ids": [
+        "deal-drift"
+      ],
+      "wheres": [
+        "close close-split"
+      ]
+    },
+    {
+      "check": "deal-drift",
+      "where": "buttons solid",
+      "msg": "The plan in .taste-skill/plan.json (the deal of 2026-12-24 05:02, seed 01588c498adeab8d) requires buttons solid and the page shows none, so apply solid from the plan to the buttons.",
+      "fix": "use the dealt buttons on the page: the PLAN printed with seed 01588c498adeab8d (start.mjs plan prints it again with the same inputs; a run with other inputs or --redeal replaced the earlier deal)",
+      "widths": [],
+      "ids": [
+        "deal-drift"
+      ],
+      "wheres": [
+        "buttons solid"
+      ]
+    },
+    {
+      "check": "deal-drift",
+      "where": "mark stack",
+      "msg": "The plan in .taste-skill/plan.json (the deal of 2026-12-24 05:02, seed 01588c498adeab8d) requires mark stack and the page shows none, so apply stack from the plan to the mark.",
+      "fix": "use the dealt mark on the page: the PLAN printed with seed 01588c498adeab8d (start.mjs plan prints it again with the same inputs; a run with other inputs or --redeal replaced the earlier deal)",
+      "widths": [],
+      "ids": [
+        "deal-drift"
+      ],
+      "wheres": [
+        "mark stack"
+      ]
+    },
+    {
+      "check": "deal-drift",
+      "where": "heading reveal data-heading-reveal=\"none\" on <html>",
+      "msg": "The plan in .taste-skill/plan.json (the deal of 2026-12-24 05:02, seed 01588c498adeab8d) requires heading reveal data-heading-reveal=\"none\" on <html> and the page shows no data-heading-reveal, so apply data-heading-reveal=\"none\" on <html> from the plan to the heading reveal.",
+      "fix": "use the dealt heading reveal on the page: the PLAN printed with seed 01588c498adeab8d (start.mjs plan prints it again with the same inputs; a run with other inputs or --redeal replaced the earlier deal)",
+      "widths": [],
+      "ids": [
+        "deal-drift"
+      ],
+      "wheres": [
+        "heading reveal data-heading-reveal=\"none\" on <html>"
+      ]
+    },
+    {
+      "check": "deal-drift",
+      "where": "palette blush-sage-slate",
+      "msg": "The plan in .taste-skill/plan.json (the deal of 2026-12-24 05:02, seed 01588c498adeab8d) requires palette blush-sage-slate and the page shows oklch(0.976 0.012 45), oklch(0.28 0.061 11), oklch(0.48 0.17 15), so apply blush-sage-slate from the plan to the palette.",
+      "fix": "use the dealt palette on the page: the PLAN printed with seed 01588c498adeab8d (start.mjs plan prints it again with the same inputs; a run with other inputs or --redeal replaced the earlier deal)",
+      "widths": [],
+      "ids": [
+        "deal-drift"
+      ],
+      "wheres": [
+        "palette blush-sage-slate"
+      ]
+    },
+    {
+      "check": "idea-generic",
+      "where": "section#prestations",
+      "msg": "#prestations is called own in the plan, and the page builds it as three-card-row (the common form on 26% of studied sites)",
+      "fix": "build the own idea the row names, or keep the common form with \"Unlike: #prestations | <what makes yours unlike it>\" in .taste-skill/idea.md and run idea-check.mjs again",
+      "widths": [],
+      "ids": [
+        "idea-generic"
+      ],
+      "wheres": [
+        "section#prestations"
+      ]
+    }
+  ],
+  "waivers": [],
+  "waived": []
+}
