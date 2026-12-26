@@ -313,7 +313,7 @@ h3 { font-size: 28px; font-weight: 400; line-height: 1.15; }
 @media (min-width: 768px) {
   .hero { min-height: calc(100svh - 96px); height: calc(100svh - 96px); }
   html.op-on .services .op-stage { min-height: 100svh; padding-block: 72px; }
-  html.op-on .services .service-content h2 { max-width: 12ch; }
+  html.op-on .services .service-content h2 { max-width: 20ch; }
 }
 @media (min-width: 768px) and (max-width: 1023px) {
   h1 { font-size: 42px; }
@@ -335,3 +335,20 @@ html.op-on .services[data-op-landed] .op-stage { pointer-events: auto; }
 html:not(.op-on) .services .service-content { opacity: 1; }
 .ar-on .ar-panel { flex-basis: min(64vw, 920px); }
 @media (min-width: 768px) { .ar-on .ar-panel__text { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; } }
+
+/* Keep opening words readable over the expanding photograph. */
+.services .service-content { background: var(--background); padding: 32px; box-sizing: border-box; }
+.services .op-full::after { background: none; }
+[data-ground="inverse"] :focus-visible, .site-footer :focus-visible { outline-color: var(--background); }
+.wordmark, .site-footer > a { min-height: 44px; align-items: center; }
+.brand-icon { width: 28px; height: 28px; margin-right: 8px; }
+html.op-on .hero:focus-within { z-index: 4; }
+html.op-on .hero:focus-within .op-leaves { visibility: visible !important; opacity: 1; translate: none; }
+html.op-on .hero:focus-within + .services .op-stage { visibility: hidden !important; }
+.philosophy { padding-top: 64px; padding-bottom: 64px; }
+@media (max-width: 767px) {
+  .services .op-full { display: none; }
+  .services .op-stage { min-height: auto; padding-block: 72px; }
+  .services .service-content { padding: 0; }
+  .philosophy { padding-block: 64px; }
+}

@@ -1,0 +1,6 @@
+[
+  {"check":"phone-number","target":"header.site-header","reason":"Le propriétaire a explicitement fourni et confirmé le numéro WhatsApp +237671262483 pour cette activité. Les trois liens utilisent ce même numéro autorisé, sans coordonnées inventées."},
+  {"check":"copy-fact","target":"section#top","reason":"Le premier écran indique les trois prestations confirmées et la plateforme réelle WhatsApp. Le contrôle ne reconnaît pas ces faits en français ; aucun prix ou lieu non fourni ne sera inventé."},
+  {"check":"deal-drift","target":"palette blush-sage-slate","reason":"Le propriétaire a choisi une identité chaleureuse et colorée. La palette rose et bordeaux a été personnalisée avec start.mjs brand lors de la reprise, et conservée plutôt que remplacée par la palette aléatoire du tirage."},
+  {"check":"blank-screen","target":"section#prestations","reason":"Le modèle reel-from-words superpose intentionnellement les prestations à l’accueil pendant le début du mouvement. L’accueil est visible et complet dans ce premier écran ; les prestations apparaissent au cours de la transition, vérifiée visuellement, et restent visibles sans scripts."}
+]

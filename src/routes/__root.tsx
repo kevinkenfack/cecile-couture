@@ -81,11 +81,11 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Cecilie Couture" },
-      { name: "description", content: "Créations sur mesure, retouches et tenues de cérémonie. Contactez Cecilie Couture sur WhatsApp." },
+      { title: "Cecile Couture" },
+      { name: "description", content: "Créations sur mesure, retouches et tenues de cérémonie. Contactez Cecile Couture sur WhatsApp." },
       { name: "author", content: "Lovable" },
-      { property: "og:title", content: "Cecilie Couture" },
-      { property: "og:description", content: "Créations sur mesure, retouches et tenues de cérémonie. Contactez Cecilie Couture sur WhatsApp." },
+      { property: "og:title", content: "Cecile Couture" },
+      { property: "og:description", content: "Créations sur mesure, retouches et tenues de cérémonie. Contactez Cecile Couture sur WhatsApp." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
 

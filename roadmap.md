@@ -1,4 +1,4 @@
-# Cecilie Couture
+# Cecile Couture
 - [x] Préciser le nom, le style et l’action principale.
 - [x] Rédiger les textes et composer une landing page courte.
 - [x] Ajouter des visuels de couture clairement présentés comme illustrations.
@@ -10,3 +10,5 @@
 - [ ] Fournir le rapport final avec les limites et les éléments à confirmer.
 
 - [x] Supprimer les composants shadcn et les dépendances inutilisées, puis vérifier le site.
+
+- [x] Corriger le nom en Cecile Couture dans les textes visibles, les titres et le message WhatsApp.

@@ -20,3 +20,19 @@ Notes: .taste-skill/inspect/inspect.md
 - D1 / M1 : rétabli la photographie complète sur téléphone (420 px de haut) et contenu son image mobile dans sa section.
 - S2 : fait apparaître le titre des prestations dès 30 % de la transition, pour supprimer les écrans sans texte.
 - D2 / S3 : ramené les panneaux de 70 à 64 vw et placé titre et texte dans deux colonnes dès 768 px.
+
+- S2 / M2 : posé les prestations sur un fond uni, élargi le titre de 12 à 20 ch et supprimé la photographie répétée sur téléphone.
+- Strip 13–14 : réduit l’espace de la philosophie à 64 px pour rendre la transition plus lisible.
+
+## Round 2, 2026-12-26T05:21:08Z
+
+Page: http://localhost:8080/
+Fingerprint: 16f99d795fe2c545
+Sheets: .taste-skill/inspect/visuals-1440.jpg, .taste-skill/inspect/visuals-390.jpg, .taste-skill/inspect/sections-1440.jpg, .taste-skill/inspect/moments-1440.jpg, .taste-skill/inspect/strip-1440.jpg
+Crops: d01.png, d02.png, d03.png, d04.png, d05.png, m01.png, m02.png, m03.png, m04.png
+Notes: .taste-skill/inspect/inspect.md
+
+**Changed**
+<!-- one line per visual you changed after looking, for example:
+- D3, the incident timeline: nine events in two lanes, the failed request selected in the accent
+- strip 7, the hand-over into the menu: the room photograph's foot cut where the next heading starts, so one picture at a time -->
