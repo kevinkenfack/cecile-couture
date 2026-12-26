@@ -32,7 +32,7 @@
  "roundFree": false,
  "idleFree": false,
  "blockKey": null,
- "latestRun": "gate/runs/2026-12-25T21-44-37.378Z-r1.json",
+ "latestRun": "gate/runs/2026-12-26T05-22-52.298Z-r1.json",
  "fp": "946e28e60f0fdaf1",
  "page": "http://localhost:8080/",
  "found": {
@@ -126,5 +126,5 @@
  "waived": [],
  "ignoredWaivers": [],
  "warnCount": 1,
- "at": "2026-12-25T21:44:37.386Z"
+ "at": "2026-12-26T05:22:52.306Z"
 }
