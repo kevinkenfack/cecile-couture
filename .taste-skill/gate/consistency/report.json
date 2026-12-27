@@ -1,8 +1,8 @@
 {
  "page": "http://localhost:8080/",
  "url": "http://localhost:8080/",
- "at": "2026-12-26T05:18:51.217Z",
- "out": "/dev-server/.taste-skill/gate/consistency",
+ "at": "2026-12-27T08:46:10.365Z",
+ "out": "/tmp/cecile-validation/.taste-skill/gate/consistency",
  "widths": [
   {
    "width": 1440,
@@ -74,11 +74,41 @@
     {
      "check": "overlap-text",
      "sev": "WARN",
+     "sel": "section#prestations > div.op-stage > div.service-content.wrap > h2",
+     "text": "Une tenue, mille possibilités.",
+     "msg": "lies over the text \"Couture sur mesure, retouches et tenues \" (div.op-leaves > p) (inside a held section or scroll scene, whose motion --quick does not check)",
+     "stop": 0,
+     "crop": "1440-04-overlap-text.jpg",
+     "fix": "move the box off the text (or the text off the box)"
+    },
+    {
+     "check": "overlap-text",
+     "sev": "WARN",
      "sel": "div.service-content.wrap > div.service-list > article:nth-of-type(1) > h3",
      "text": "Créer à votre mesure",
      "msg": "lies over the text \"Parlons de votre projet\" (div.op-leaves > a.contact-button) (inside a held section or scroll scene, whose motion --quick does not check)",
      "stop": 0,
-     "crop": "1440-04-overlap-text.jpg",
+     "crop": "1440-05-overlap-text.jpg",
+     "fix": "move the box off the text (or the text off the box)"
+    },
+    {
+     "check": "overlap-text",
+     "sev": "WARN",
+     "sel": "div.service-content.wrap > div.service-list > article:nth-of-type(1) > p",
+     "text": "Une pièce imaginée pour votre silhouette et vos ",
+     "msg": "lies over the text \"Contact sur WhatsApp\" (div.op-leaves > span.platform-note) (inside a held section or scroll scene, whose motion --quick does not check)",
+     "stop": 0,
+     "crop": "1440-06-overlap-text.jpg",
+     "fix": "move the box off the text (or the text off the box)"
+    },
+    {
+     "check": "overlap-text",
+     "sev": "WARN",
+     "sel": "div.service-content.wrap > div.service-list > article:nth-of-type(1) > span.service-detail",
+     "text": "Créations sur mesure",
+     "msg": "lies over the text \"Voir le savoir-faire\" (div.op-leaves > a.quiet-link) (inside a held section or scroll scene, whose motion --quick does not check)",
+     "stop": 0,
+     "crop": "1440-07-overlap-text.jpg",
      "fix": "move the box off the text (or the text off the box)"
     },
     {
@@ -88,7 +118,7 @@
      "text": "prennent forme.",
      "msg": "sits across the edge of a panel behind it (inside a held section or scroll scene, whose motion --quick does not check)",
      "stop": 0,
-     "crop": "1440-05-cut-text.jpg",
+     "crop": "1440-08-cut-text.jpg",
      "fix": "give the text room: no overflow clipping a line, no line past its box"
     },
     {
@@ -98,7 +128,7 @@
      "text": "Une tenue, mille possibilités.",
      "msg": "a section over 1.5 screens long with no link or button in it",
      "stop": 1,
-     "crop": "1440-08-cta.jpg",
+     "crop": "1440-11-cta.jpg",
      "fix": "add the action: a button in the hero, one on every priced item, one in the closing section"
     },
     {
@@ -108,7 +138,7 @@
      "text": "Tout commence par une envie.",
      "msg": "a section over 1.5 screens long with no link or button in it",
      "stop": 4,
-     "crop": "1440-11-cta.jpg",
+     "crop": "1440-14-cta.jpg",
      "fix": "add the action: a button in the hero, one on every priced item, one in the closing section"
     },
     {
@@ -118,7 +148,7 @@
      "text": "Parlons de votre projet",
      "msg": "\"Parlons de votre projet\" does not start with a verb (book, buy, try, start, get, see...)",
      "stop": 0,
-     "crop": "1440-06-copy-buttons.jpg",
+     "crop": "1440-09-copy-buttons.jpg",
      "fix": "label buttons with a verb and what the visitor gets (\"Book a room\", \"Start free trial\")"
     },
     {
@@ -153,7 +183,7 @@
      "sev": "WARN",
      "sel": "head",
      "text": "",
-     "msg": "the head lacks og:image, theme-color: a shared link shows no picture or title of its own",
+     "msg": "the head lacks theme-color: a shared link shows no picture or title of its own",
      "stop": null,
      "fix": "copy the head block of starter.html: og tags, twitter:card, the icon and theme-color (references/system.md, Head)"
     },
@@ -164,7 +194,7 @@
      "text": "Déroulement proposé à confirmer",
      "msg": "1 fact marked as assumed, for the report: \"Déroulement proposé à confirmer\"",
      "stop": 4,
-     "crop": "1440-12-assumed.jpg",
+     "crop": "1440-15-assumed.jpg",
      "fix": "list each assumed fact in the report for the client to confirm, or take it from the brief"
     },
     {
@@ -448,7 +478,7 @@
    "text": "Une tenue, mille possibilités.",
    "msg": "Pictures, effects and mocks cover 0% of the section against a 15% minimum, so add a picture showing the feature.",
    "stop": 1,
-   "crop": "1440-07-no-visual.jpg",
+   "crop": "1440-10-no-visual.jpg",
    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
    "width": 1440
   },
@@ -459,7 +489,7 @@
    "text": "De la couleur. Du caractère.",
    "msg": "Pictures, effects and mocks cover 0% of the section against a 15% minimum, so add a picture showing the feature.",
    "stop": 6,
-   "crop": "1440-13-no-visual.jpg",
+   "crop": "1440-16-no-visual.jpg",
    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
    "width": 1440
   },
@@ -470,7 +500,7 @@
    "text": "Et si on en parlait ?",
    "msg": "the closing section is only text: no picture, icon, mock or effect in it",
    "stop": 7,
-   "crop": "1440-15-text-only.jpg",
+   "crop": "1440-18-text-only.jpg",
    "fix": "give the section a visual: a photograph that fits, the real icons, or a UI fragment on a ground",
    "width": 1440
   },
@@ -491,7 +521,7 @@
    "text": "Vos enviesprennent forme.",
    "msg": "100% of the section is empty: 752px above its first content, in its 740px of rows (WARN over 35%, FAIL over 50%)",
    "stop": 2,
-   "crop": "1440-10-empty-area.jpg",
+   "crop": "1440-13-empty-area.jpg",
    "fix": "fill the section: a picture or a second column beside the words, or more of its own content; never a height or padding of its own to stretch it",
    "width": 1440
   },
@@ -502,7 +532,7 @@
    "text": "De la couleur. Du caractère.",
    "msg": "74% of the section is empty: 352px of empty rows between its content, 13% beside content that covers under half the container, in its 563px of rows (WARN over 35%, FAIL over 50%)",
    "stop": 6,
-   "crop": "1440-14-empty-area.jpg",
+   "crop": "1440-17-empty-area.jpg",
    "fix": "fill the section: a picture or a second column beside the words, or more of its own content; never a height or padding of its own to stretch it",
    "width": 1440
   },
@@ -513,7 +543,7 @@
    "text": "Le style, c’est le vôtre.",
    "msg": "the section's heading starts at 365px, 278px off the page margin (87px), and no other section starts there",
    "stop": 7,
-   "crop": "1440-16-off-grid.jpg",
+   "crop": "1440-19-off-grid.jpg",
    "fix": "move it onto the page margin, or the column edge its section uses",
    "width": 1440
   },
@@ -524,7 +554,7 @@
    "text": "",
    "stop": 1,
    "msg": "the sections overlap by 517px",
-   "crop": "1440-09-section-gaps.jpg",
+   "crop": "1440-12-section-gaps.jpg",
    "fix": "keep adjacent occupied content from overlapping",
    "width": 1440
   },
@@ -677,7 +707,7 @@
  ],
  "counts": {
   "FAIL": 2,
-  "WARN": 20
+  "WARN": 23
  },
  "checks": {
   "assets": "PASS",

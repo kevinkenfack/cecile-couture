@@ -1,7 +1,7 @@
 {
  "page": "http://localhost:8080/",
- "at": "2026-12-26T05:21:08.554Z",
- "seconds": 51,
+ "at": "2026-12-27T08:45:15.324Z",
+ "seconds": 47,
  "film": {
   "stages": [
    {
@@ -108,7 +108,7 @@
  "views": [
   {
    "width": 1440,
-   "found": 5,
+   "found": 3,
    "sections": [
     {
      "id": "S1",
@@ -121,23 +121,23 @@
     {
      "id": "S2",
      "sel": "section#prestations",
-     "y": 900,
-     "h": 850,
+     "y": 96,
+     "h": 2250,
      "w": 1440,
      "cut": false
     },
     {
      "id": "S3",
      "sel": "section#approche",
-     "y": 1750,
-     "h": 3743,
+     "y": 2346,
+     "h": 2473,
      "w": 1440,
-     "cut": true
+     "cut": false
     },
     {
      "id": "S4",
      "sel": "section#inspirations",
-     "y": 5493,
+     "y": 4819,
      "h": 787,
      "w": 1440,
      "cut": false
@@ -145,7 +145,7 @@
     {
      "id": "S5",
      "sel": "section#philosophie",
-     "y": 6280,
+     "y": 5606,
      "h": 264,
      "w": 1440,
      "cut": false
@@ -153,7 +153,7 @@
     {
      "id": "S6",
      "sel": "section#contact",
-     "y": 6543,
+     "y": 5870,
      "h": 414,
      "w": 1440,
      "cut": false
@@ -161,7 +161,7 @@
     {
      "id": "S7",
      "sel": "footer.site-footer.footer",
-     "y": 6958,
+     "y": 6284,
      "h": 140,
      "w": 1440,
      "cut": false
@@ -177,27 +177,12 @@
       "data-subject=\"outils de couture\""
      ],
      "r": {
-      "x": 649.09375,
-      "y": 138,
-      "w": 704.515625,
-      "h": 720
+      "x": 416.07562255859375,
+      "y": 155.97000122070312,
+      "w": 1080.172607421875,
+      "h": 720.115234375
      },
-     "frame": {
-      "sel": "section#top > figure.hero-photo.hero__media",
-      "self": false,
-      "why": "a figure",
-      "r": {
-       "x": 649.09375,
-       "y": 138,
-       "w": 704.515625,
-       "h": 720
-      },
-      "radius": 0,
-      "ground": "#fff5f1",
-      "gradient": false,
-      "shadow": false,
-      "border": false
-     },
+     "frame": null,
      "behind": "#fff5f1",
      "raster": {
       "src": "cecilie-outils.webp",
@@ -207,7 +192,7 @@
       "complete": true,
       "broken": false,
       "fit": "cover",
-      "rw": 704.515625,
+      "rw": 1080,
       "rh": 720,
       "alt": "Ciseaux, fil orange et mètre de couture",
       "placeholder": false
@@ -216,24 +201,24 @@
      "id": "D1",
      "file": "d01.png",
      "crop": {
-      "x": 625,
-      "y": 114,
-      "w": 753,
-      "h": 768
+      "x": 392,
+      "y": 131,
+      "w": 1048,
+      "h": 770
      },
      "cut": false,
      "fr": {
-      "x": 649.09375,
-      "y": 138,
-      "w": 704.515625,
-      "h": 720
+      "x": 416.07562255859375,
+      "y": 155.97000122070312,
+      "w": 1080.172607421875,
+      "h": 720.115234375
      },
      "px": {
       "ground": "#fff5f1",
-      "ink": 0.31166370468365223,
+      "ink": 0.2171459086427867,
       "insetCss": 2,
       "frameCss": {
-       "w": 705,
+       "w": 1024,
        "h": 720
       },
       "bars": {
@@ -249,260 +234,50 @@
        "r": 0
       },
       "box": {
-       "l": 2,
-       "t": 47,
-       "r": 2,
-       "b": 3
+       "l": 232,
+       "t": 65,
+       "r": 86,
+       "b": 2
       },
-      "spanW": 1,
-      "spanH": 0.9357541899441341,
-      "boxShare": 0.9357541899441341,
-      "kept": 0.3116617123183959,
+      "spanW": 0.692156862745098,
+      "spanH": 0.9120111731843575,
+      "boxShare": 0.6312547924197612,
+      "kept": 0.2171445393799978,
       "dominant": "#ececec",
       "contrast": 1.1,
-      "tones": 309
+      "tones": 304
      },
      "W": 1440,
      "hints": [
-      "Frame: `section#top > figure.hero-photo.hero__media` (a figure), 705×720 px, ground #fff5f1; the visual is 100% of its area.",
-      "Drawn content spans 100% of the frame's width and 94% of its height (94% of its area); ink on 31% of the frame; empty margin 47px above, 2px right, 3px below, 2px left of it in a 705×720px frame.",
-      "Raster: cecilie-outils.webp is 1800×1200, drawn at 705×720 css px (object-fit cover): 1.2 device px per file px on a 2x screen, soft (it needs a file 2160 px wide).",
+      "Frame: none around it (it sits on the section's ground); measured inside its own box.",
+      "Raster: cecilie-outils.webp is 1800×1200, drawn at 1080×720 css px (object-fit cover): 1.2 device px per file px on a 2x screen, soft (it needs a file 2160 px wide).",
       "Placeholder: not by name, mark or an empty picture.",
-      "Colour: the largest drawn tone #ececec on the frame's ground #fff5f1: 1.1:1 (under 1.5:1: tone on tone, it barely separates from its ground); 309 colours make 80% of its drawn pixels.",
-      "Against the page: the frame's ground #fff5f1 on #fcf4f4: 1.01:1 (the frame barely separates from the page by colour)."
+      "Colour: the largest drawn tone #ececec on the frame's ground #fff5f1: 1.1:1 (under 1.5:1: tone on tone, it barely separates from its ground); 304 colours make 80% of its drawn pixels."
      ]
     },
     {
      "type": "raster",
      "kind": "raster",
-     "sel": "section#prestations > div.op-stage > figure.op-full > img",
-     "section": "section#prestations",
-     "marks": [
-      "data-subject=\"outils de couture\""
-     ],
-     "r": {
-      "x": 0,
-      "y": 900,
-      "w": 1440,
-      "h": 900
-     },
-     "frame": {
-      "sel": "section#prestations > div.op-stage > figure.op-full",
-      "self": false,
-      "why": "a figure",
-      "r": {
-       "x": 0,
-       "y": 900,
-       "w": 1440,
-       "h": 900
-      },
-      "radius": 0,
-      "ground": "#fff5f1",
-      "gradient": false,
-      "shadow": false,
-      "border": false
-     },
-     "behind": "#fff5f1",
-     "raster": {
-      "src": "cecilie-outils.webp",
-      "data": false,
-      "nw": 1800,
-      "nh": 1200,
-      "complete": true,
-      "broken": false,
-      "fit": "cover",
-      "rw": 1440,
-      "rh": 900,
-      "alt": "Outils de couture, photographie d’inspiration",
-      "placeholder": false
-     },
-     "canvasNote": "",
-     "id": "D2",
-     "file": "d02.png",
-     "crop": {
-      "x": 0,
-      "y": 876,
-      "w": 1440,
-      "h": 948
-     },
-     "cut": false,
-     "fr": {
-      "x": 0,
-      "y": 900,
-      "w": 1440,
-      "h": 900
-     },
-     "px": {
-      "ground": "#fff5f1",
-      "ink": 0.119502026959809,
-      "insetCss": 2,
-      "frameCss": {
-       "w": 1440,
-       "h": 900
-      },
-      "bars": {
-       "rows": 0,
-       "cols": 0
-      },
-      "around": "#fcf4f4",
-      "frameContrast": 1.01,
-      "edgeBars": {
-       "t": 0,
-       "b": 0,
-       "l": 0,
-       "r": 0
-      },
-      "box": {
-       "l": 79,
-       "t": 33,
-       "r": 2,
-       "b": 2
-      },
-      "spanW": 0.9463788300835655,
-      "spanH": 0.9654017857142857,
-      "boxShare": 0.9136358125248707,
-      "kept": 0.11949580929168324,
-      "dominant": "#441c24",
-      "contrast": 13.62,
-      "tones": 261
-     },
-     "W": 1440,
-     "hints": [
-      "Frame: `section#prestations > div.op-stage > figure.op-full` (a figure), 1440×900 px, ground #fff5f1; the visual is 100% of its area.",
-      "Drawn content spans 95% of the frame's width and 97% of its height (91% of its area); ink on 12% of the frame; empty margin 33px above, 2px right, 2px below, 79px left of it in a 1440×900px frame.",
-      "Raster: cecilie-outils.webp is 1800×1200, drawn at 1440×900 css px (object-fit cover): 1.6 device px per file px on a 2x screen, soft (it needs a file 2880 px wide).",
-      "Placeholder: not by name, mark or an empty picture.",
-      "Colour: the largest drawn tone #441c24 on the frame's ground #fff5f1: 13.62:1; 261 colours make 80% of its drawn pixels.",
-      "Against the page: the frame's ground #fff5f1 on #fcf4f4: 1.01:1 (the frame barely separates from the page by colour)."
-     ]
-    },
-    {
-     "type": "raster",
-     "kind": "raster",
-     "sel": "div.ar-sideways__row > article.ar-panel:nth-of-type(1) > figure.ar-plate > img",
-     "section": "section#approche",
-     "marks": [
-      "data-subject=\"tissus\""
-     ],
-     "r": {
-      "x": 86.390625,
-      "y": 2583.03125,
-      "w": 920,
-      "h": 486
-     },
-     "frame": {
-      "sel": "div.ar-sideways__pin > div.ar-sideways__row > article.ar-panel:nth-of-type(1) > figure.ar-plate",
-      "self": false,
-      "why": "a figure",
-      "r": {
-       "x": 86.40625,
-       "y": 2035.0625,
-       "w": 1267.1875,
-       "h": 950.390625
-      },
-      "radius": 0,
-      "ground": "#322127",
-      "gradient": false,
-      "shadow": false,
-      "border": false
-     },
-     "behind": "#322127",
-     "raster": {
-      "src": "cecilie-tissus.webp",
-      "data": false,
-      "nw": 1200,
-      "nh": 797,
-      "complete": true,
-      "broken": false,
-      "fit": "cover",
-      "rw": 1267.1875,
-      "rh": 950.390625,
-      "alt": "Nuancier de tissus et de couleurs",
-      "placeholder": false
-     },
-     "canvasNote": "",
-     "id": "D3",
-     "file": "d03.png",
-     "crop": {
-      "x": 62,
-      "y": 2559,
-      "w": 969,
-      "h": 535
-     },
-     "cut": false,
-     "fr": {
-      "x": 86.390625,
-      "y": 2583.03125,
-      "w": 920,
-      "h": 486
-     },
-     "px": {
-      "ground": "#322127",
-      "ink": 0.5424088133504865,
-      "insetCss": 2,
-      "frameCss": {
-       "w": 920,
-       "h": 486
-      },
-      "bars": {
-       "rows": 0,
-       "cols": 0
-      },
-      "around": "#342424",
-      "frameContrast": 1.03,
-      "edgeBars": {
-       "t": 0,
-       "b": 0,
-       "l": 0,
-       "r": 0
-      },
-      "box": {
-       "l": 2,
-       "t": 57,
-       "r": 2,
-       "b": 2
-      },
-      "spanW": 1,
-      "spanH": 0.8858921161825726,
-      "boxShare": 0.8858921161825726,
-      "kept": 0.5424088133504865,
-      "dominant": "#ececfc",
-      "contrast": 13,
-      "tones": 416
-     },
-     "W": 1440,
-     "hints": [
-      "Frame: `div.ar-sideways__pin > div.ar-sideways__row > article.ar-panel:nth-of-type(1) > figure.ar-plate` (a figure), 1267×950 px, ground #322127; the visual is 37% of its area.",
-      "Drawn content spans 100% of the frame's width and 89% of its height (89% of its area); ink on 54% of the frame; empty margin 57px above, 2px right, 2px below, 2px left of it in a 920×486px frame.",
-      "Raster: cecilie-tissus.webp is 1200×797, drawn at 1267×950 css px (object-fit cover): 2.38 device px per file px on a 2x screen, soft (it needs a file 2862 px wide).",
-      "Placeholder: not by name, mark or an empty picture.",
-      "Colour: the largest drawn tone #ececfc on the frame's ground #322127: 13:1; 416 colours make 80% of its drawn pixels.",
-      "Against the page: the frame's ground #322127 on #342424: 1.03:1 (the frame barely separates from the page by colour)."
-     ]
-    },
-    {
-     "type": "raster",
-     "kind": "raster",
-     "sel": "div.ar-sideways__row > article.ar-panel:nth-of-type(2) > figure.ar-plate > img",
+     "sel": "div.ar-sideways__row > article.ar-panel.was-on:nth-of-type(2) > figure.ar-plate > img",
      "section": "section#approche",
      "marks": [
       "data-subject=\"fils\""
      ],
      "r": {
-      "x": 239.390625,
-      "y": 3390.03125,
+      "x": 833.390625,
+      "y": 2796.03125,
       "w": 920,
       "h": 486
      },
      "frame": {
-      "sel": "div.ar-sideways__pin > div.ar-sideways__row > article.ar-panel:nth-of-type(2) > figure.ar-plate",
+      "sel": "div.ar-sideways__pin > div.ar-sideways__row > article.ar-panel.was-on:nth-of-type(2) > figure.ar-plate",
       "self": false,
       "why": "a figure",
       "r": {
-       "x": 86.40625,
-       "y": 3176.890625,
-       "w": 1267.1875,
-       "h": 950.390625
+       "x": -526.609375,
+       "y": 2583.03125,
+       "w": 920,
+       "h": 486
       },
       "radius": 0,
       "ground": "#322127",
@@ -519,173 +294,69 @@
       "complete": true,
       "broken": false,
       "fit": "cover",
-      "rw": 1267.1875,
-      "rh": 950.390625,
+      "rw": 920,
+      "rh": 486,
       "alt": "Bobines de fils aux couleurs variées",
       "placeholder": false
      },
      "canvasNote": "",
-     "id": "D4",
-     "file": "d04.png",
+     "id": "D2",
+     "file": "d02.png",
      "crop": {
-      "x": 215,
-      "y": 3366,
-      "w": 969,
+      "x": 809,
+      "y": 2772,
+      "w": 631,
       "h": 535
      },
      "cut": false,
      "fr": {
-      "x": 239.390625,
-      "y": 3390.03125,
+      "x": 833.390625,
+      "y": 2796.03125,
       "w": 920,
       "h": 486
      },
      "px": {
       "ground": "#322127",
-      "ink": 0.5048265958796136,
+      "ink": 0.5262243416389697,
       "insetCss": 2,
       "frameCss": {
-       "w": 920,
+       "w": 607,
        "h": 486
       },
       "bars": {
-       "rows": 2,
+       "rows": 47,
        "cols": 0
       },
       "around": "#342424",
       "frameContrast": 1.03,
       "edgeBars": {
        "t": 0,
-       "b": 0,
+       "b": 45,
        "l": 0,
        "r": 0
       },
       "box": {
        "l": 2,
-       "t": 67,
-       "r": 2,
-       "b": 2
-      },
-      "spanW": 1,
-      "spanH": 0.8651452282157677,
-      "boxShare": 0.8651452282157677,
-      "kept": 0.5010894381126674,
-      "dominant": "#ccd4cc",
-      "contrast": 10.02,
-      "tones": 424
-     },
-     "W": 1440,
-     "hints": [
-      "Frame: `div.ar-sideways__pin > div.ar-sideways__row > article.ar-panel:nth-of-type(2) > figure.ar-plate` (a figure), 1267×950 px, ground #322127; the visual is 37% of its area.",
-      "Drawn content spans 100% of the frame's width and 87% of its height (87% of its area); ink on 50% of the frame; empty margin 67px above, 2px right, 2px below, 2px left of it in a 920×486px frame; bars, borders and rules are not counted as content.",
-      "Raster: cecilie-fils.webp is 1200×800, drawn at 1267×950 css px (object-fit cover): 2.38 device px per file px on a 2x screen, soft (it needs a file 2852 px wide).",
-      "Placeholder: not by name, mark or an empty picture.",
-      "Colour: the largest drawn tone #ccd4cc on the frame's ground #322127: 10.02:1; 424 colours make 80% of its drawn pixels.",
-      "Against the page: the frame's ground #322127 on #342424: 1.03:1 (the frame barely separates from the page by colour)."
-     ]
-    },
-    {
-     "type": "raster",
-     "kind": "raster",
-     "sel": "div.ar-sideways__row > article.ar-panel:nth-of-type(3) > figure.ar-plate > img",
-     "section": "section#approche",
-     "marks": [
-      "data-subject=\"machine à coudre\""
-     ],
-     "r": {
-      "x": 433.390625,
-      "y": 4156.03125,
-      "w": 920,
-      "h": 486
-     },
-     "frame": {
-      "sel": "div.ar-sideways__pin > div.ar-sideways__row > article.ar-panel:nth-of-type(3) > figure.ar-plate",
-      "self": false,
-      "why": "a figure",
-      "r": {
-       "x": 86.40625,
-       "y": 4318.71875,
-       "w": 1267.1875,
-       "h": 950.390625
-      },
-      "radius": 0,
-      "ground": "#322127",
-      "gradient": false,
-      "shadow": false,
-      "border": false
-     },
-     "behind": "#322127",
-     "raster": {
-      "src": "cecilie-machine.webp",
-      "data": false,
-      "nw": 1200,
-      "nh": 852,
-      "complete": true,
-      "broken": false,
-      "fit": "cover",
-      "rw": 1267.1875,
-      "rh": 950.390625,
-      "alt": "Machine à coudre traditionnelle sur une table",
-      "placeholder": false
-     },
-     "canvasNote": "",
-     "id": "D5",
-     "file": "d05.png",
-     "crop": {
-      "x": 409,
-      "y": 4132,
-      "w": 969,
-      "h": 535
-     },
-     "cut": false,
-     "fr": {
-      "x": 433.390625,
-      "y": 4156.03125,
-      "w": 920,
-      "h": 486
-     },
-     "px": {
-      "ground": "#cdd3cb",
-      "ink": 0.49660258384823064,
-      "insetCss": 2,
-      "frameCss": {
-       "w": 920,
-       "h": 486
-      },
-      "bars": {
-       "rows": 73,
-       "cols": 0
-      },
-      "around": "#342424",
-      "frameContrast": 9.65,
-      "edgeBars": {
-       "t": 0,
-       "b": 73,
-       "l": 0,
-       "r": 0
-      },
-      "box": {
-       "l": 6,
-       "t": 2,
+       "t": 154,
        "r": 2,
        "b": 0
       },
-      "spanW": 0.9956331877729258,
-      "spanH": 0.8485477178423236,
-      "boxShare": 0.8448422692927938,
-      "kept": 0.35158727282610663,
-      "dominant": "#bcc4bc",
-      "contrast": 1.17,
-      "tones": 120
+      "spanW": 1,
+      "spanH": 0.5912863070539419,
+      "boxShare": 0.5912863070539419,
+      "kept": 0.43378198908638,
+      "dominant": "#9cb4d4",
+      "contrast": 7.16,
+      "tones": 404
      },
      "W": 1440,
      "hints": [
-      "Frame: `div.ar-sideways__pin > div.ar-sideways__row > article.ar-panel:nth-of-type(3) > figure.ar-plate` (a figure), 1267×950 px, ground #322127; the visual is 37% of its area.",
-      "Drawn content spans 100% of the frame's width and 85% of its height (84% of its area); ink on 50% of the frame; empty margin 2px above, 2px right, 0px below, 6px left of it in a 920×486px frame (inside a 73px bar along the bottom); bars, borders and rules are not counted as content.",
-      "Raster: cecilie-machine.webp is 1200×852, drawn at 1267×950 css px (object-fit cover): 2.23 device px per file px on a 2x screen, soft (it needs a file 2678 px wide).",
+      "Frame: `div.ar-sideways__pin > div.ar-sideways__row > article.ar-panel.was-on:nth-of-type(2) > figure.ar-plate` (a figure), 920×486 px, ground #322127; the visual is 100% of its area.",
+      "Drawn content spans 100% of the frame's width and 59% of its height (59% of its area); ink on 53% of the frame; empty margin 154px above, 2px right, 0px below, 2px left of it in a 607×486px frame (inside a 45px bar along the bottom); the widest, 154px above the content; bars, borders and rules are not counted as content.",
+      "Raster: cecilie-fils.webp is 1200×800, drawn at 920×486 css px (object-fit cover): 1.53 device px per file px on a 2x screen, soft (it needs a file 1841 px wide).",
       "Placeholder: not by name, mark or an empty picture.",
-      "Colour: the largest drawn tone #bcc4bc on the frame's ground #cdd3cb: 1.17:1 (under 1.5:1: tone on tone, it barely separates from its ground); 120 colours make 80% of its drawn pixels.",
-      "Against the page: the frame's ground #cdd3cb on #342424: 9.65:1."
+      "Colour: the largest drawn tone #9cb4d4 on the frame's ground #322127: 7.16:1; 404 colours make 80% of its drawn pixels.",
+      "Against the page: the frame's ground #322127 on #342424: 1.03:1 (the frame barely separates from the page by colour)."
      ]
     }
    ]

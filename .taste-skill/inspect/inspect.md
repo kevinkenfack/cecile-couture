@@ -1,6 +1,6 @@
 # Inspect: http://localhost:8080/
 
-Rendered 2026-12-26T05:21:08Z at 1440×900 and 390×844, device pixel ratio 2, in 51 s. 5 visuals at 1440, 4 visuals at 390.
+Rendered 2026-12-27T08:45:15Z at 1440×900 and 390×844, device pixel ratio 2, in 47 s. 2 visuals at 1440 (the 2 largest of 3), 4 visuals at 390.
 
 Open the sheets (visuals-1440.jpg, visuals-390.jpg, sections-1440.jpg, moments-1440.jpg, strip-1440.jpg), then each crop below at full size: it is the visual and its frame at 2x with 24 px around it. The hints are measurements, not verdicts; they say where to look. Then answer the finish questions at the end for each visual, change what reads crude, rebuild, and look again.
 
@@ -8,72 +8,31 @@ Open the sheets (visuals-1440.jpg, visuals-390.jpg, sections-1440.jpg, moments-1
 
 | id | kind | size | frame | drawn content | detail | colour |
 |---|---|---|---|---|---|---|
-| D1 | raster | 705×720 | panel 705×720 | spans 100% × 94%, ink 31% | 1800×1200 file | #ececec on #fff5f1, 1.1:1, 309 tones |
-| D2 | raster | 1440×900 | panel 1440×900 | spans 95% × 97%, ink 12% | 1800×1200 file | #441c24 on #fff5f1, 13.62:1, 261 tones |
-| D3 | raster | 920×486 | panel 1267×950 | spans 100% × 89%, ink 54% | 1200×797 file | #ececfc on #322127, 13:1, 416 tones |
-| D4 | raster | 920×486 | panel 1267×950 | spans 100% × 87%, ink 50% | 1200×800 file | #ccd4cc on #322127, 10.02:1, 424 tones |
-| D5 | raster | 920×486 | panel 1267×950 | spans 100% × 85%, ink 50% | 1200×852 file | #bcc4bc on #cdd3cb, 1.17:1, 120 tones |
+| D1 | raster | 1080×720 | none | spans 69% × 91%, ink 22% | 1800×1200 file | #ececec on #fff5f1, 1.1:1, 304 tones |
+| D2 | raster | 920×486 | panel 920×486 | spans 100% × 59%, ink 53% | 1200×800 file | #9cb4d4 on #322127, 7.16:1, 404 tones |
 
-Across the 5 visuals at 1440: frame radii 0px; svg stroke widths none.
+Across the 2 visuals at 1440: frame radii 0px; svg stroke widths none.
 
-### D1: raster, 705×720 px
+### D1: raster, 1080×720 px
 
-`section#top > figure.hero-photo.hero__media > img`. Crop: d01.png (1506×1536 px). Marks: data-subject="outils de couture".
+`section#top > figure.hero-photo.hero__media > img`. Crop: d01.png (2096×1540 px). Marks: data-subject="outils de couture".
 
-- Frame: `section#top > figure.hero-photo.hero__media` (a figure), 705×720 px, ground #fff5f1; the visual is 100% of its area.
-- Drawn content spans 100% of the frame's width and 94% of its height (94% of its area); ink on 31% of the frame; empty margin 47px above, 2px right, 3px below, 2px left of it in a 705×720px frame.
-- Raster: cecilie-outils.webp is 1800×1200, drawn at 705×720 css px (object-fit cover): 1.2 device px per file px on a 2x screen, soft (it needs a file 2160 px wide).
+- Frame: none around it (it sits on the section's ground); measured inside its own box.
+- Raster: cecilie-outils.webp is 1800×1200, drawn at 1080×720 css px (object-fit cover): 1.2 device px per file px on a 2x screen, soft (it needs a file 2160 px wide).
 - Placeholder: not by name, mark or an empty picture.
-- Colour: the largest drawn tone #ececec on the frame's ground #fff5f1: 1.1:1 (under 1.5:1: tone on tone, it barely separates from its ground); 309 colours make 80% of its drawn pixels.
-- Against the page: the frame's ground #fff5f1 on #fcf4f4: 1.01:1 (the frame barely separates from the page by colour).
+- Colour: the largest drawn tone #ececec on the frame's ground #fff5f1: 1.1:1 (under 1.5:1: tone on tone, it barely separates from its ground); 304 colours make 80% of its drawn pixels.
 - Ask: material, size, edges, sharp, contrast, consistency, compare.
 
-### D2: raster, 1440×900 px
+### D2: raster, 920×486 px
 
-`section#prestations > div.op-stage > figure.op-full > img`. Crop: d02.png (2880×1896 px). Marks: data-subject="outils de couture".
+`div.ar-sideways__row > article.ar-panel.was-on:nth-of-type(2) > figure.ar-plate > img` in `section#approche`. Crop: d02.png (1262×1070 px). Marks: data-subject="fils".
 
-- Frame: `section#prestations > div.op-stage > figure.op-full` (a figure), 1440×900 px, ground #fff5f1; the visual is 100% of its area.
-- Drawn content spans 95% of the frame's width and 97% of its height (91% of its area); ink on 12% of the frame; empty margin 33px above, 2px right, 2px below, 79px left of it in a 1440×900px frame.
-- Raster: cecilie-outils.webp is 1800×1200, drawn at 1440×900 css px (object-fit cover): 1.6 device px per file px on a 2x screen, soft (it needs a file 2880 px wide).
+- Frame: `div.ar-sideways__pin > div.ar-sideways__row > article.ar-panel.was-on:nth-of-type(2) > figure.ar-plate` (a figure), 920×486 px, ground #322127; the visual is 100% of its area.
+- Drawn content spans 100% of the frame's width and 59% of its height (59% of its area); ink on 53% of the frame; empty margin 154px above, 2px right, 0px below, 2px left of it in a 607×486px frame (inside a 45px bar along the bottom); the widest, 154px above the content; bars, borders and rules are not counted as content.
+- Raster: cecilie-fils.webp is 1200×800, drawn at 920×486 css px (object-fit cover): 1.53 device px per file px on a 2x screen, soft (it needs a file 1841 px wide).
 - Placeholder: not by name, mark or an empty picture.
-- Colour: the largest drawn tone #441c24 on the frame's ground #fff5f1: 13.62:1; 261 colours make 80% of its drawn pixels.
-- Against the page: the frame's ground #fff5f1 on #fcf4f4: 1.01:1 (the frame barely separates from the page by colour).
-- Ask: material, size, edges, sharp, contrast, consistency, compare.
-
-### D3: raster, 920×486 px
-
-`div.ar-sideways__row > article.ar-panel:nth-of-type(1) > figure.ar-plate > img` in `section#approche`. Crop: d03.png (1938×1070 px). Marks: data-subject="tissus".
-
-- Frame: `div.ar-sideways__pin > div.ar-sideways__row > article.ar-panel:nth-of-type(1) > figure.ar-plate` (a figure), 1267×950 px, ground #322127; the visual is 37% of its area.
-- Drawn content spans 100% of the frame's width and 89% of its height (89% of its area); ink on 54% of the frame; empty margin 57px above, 2px right, 2px below, 2px left of it in a 920×486px frame.
-- Raster: cecilie-tissus.webp is 1200×797, drawn at 1267×950 css px (object-fit cover): 2.38 device px per file px on a 2x screen, soft (it needs a file 2862 px wide).
-- Placeholder: not by name, mark or an empty picture.
-- Colour: the largest drawn tone #ececfc on the frame's ground #322127: 13:1; 416 colours make 80% of its drawn pixels.
+- Colour: the largest drawn tone #9cb4d4 on the frame's ground #322127: 7.16:1; 404 colours make 80% of its drawn pixels.
 - Against the page: the frame's ground #322127 on #342424: 1.03:1 (the frame barely separates from the page by colour).
-- Ask: material, size, edges, sharp, contrast, consistency, compare.
-
-### D4: raster, 920×486 px
-
-`div.ar-sideways__row > article.ar-panel:nth-of-type(2) > figure.ar-plate > img` in `section#approche`. Crop: d04.png (1938×1070 px). Marks: data-subject="fils".
-
-- Frame: `div.ar-sideways__pin > div.ar-sideways__row > article.ar-panel:nth-of-type(2) > figure.ar-plate` (a figure), 1267×950 px, ground #322127; the visual is 37% of its area.
-- Drawn content spans 100% of the frame's width and 87% of its height (87% of its area); ink on 50% of the frame; empty margin 67px above, 2px right, 2px below, 2px left of it in a 920×486px frame; bars, borders and rules are not counted as content.
-- Raster: cecilie-fils.webp is 1200×800, drawn at 1267×950 css px (object-fit cover): 2.38 device px per file px on a 2x screen, soft (it needs a file 2852 px wide).
-- Placeholder: not by name, mark or an empty picture.
-- Colour: the largest drawn tone #ccd4cc on the frame's ground #322127: 10.02:1; 424 colours make 80% of its drawn pixels.
-- Against the page: the frame's ground #322127 on #342424: 1.03:1 (the frame barely separates from the page by colour).
-- Ask: material, size, edges, sharp, contrast, consistency, compare.
-
-### D5: raster, 920×486 px
-
-`div.ar-sideways__row > article.ar-panel:nth-of-type(3) > figure.ar-plate > img` in `section#approche`. Crop: d05.png (1938×1070 px). Marks: data-subject="machine à coudre".
-
-- Frame: `div.ar-sideways__pin > div.ar-sideways__row > article.ar-panel:nth-of-type(3) > figure.ar-plate` (a figure), 1267×950 px, ground #322127; the visual is 37% of its area.
-- Drawn content spans 100% of the frame's width and 85% of its height (84% of its area); ink on 50% of the frame; empty margin 2px above, 2px right, 0px below, 6px left of it in a 920×486px frame (inside a 73px bar along the bottom); bars, borders and rules are not counted as content.
-- Raster: cecilie-machine.webp is 1200×852, drawn at 1267×950 css px (object-fit cover): 2.23 device px per file px on a 2x screen, soft (it needs a file 2678 px wide).
-- Placeholder: not by name, mark or an empty picture.
-- Colour: the largest drawn tone #bcc4bc on the frame's ground #cdd3cb: 1.17:1 (under 1.5:1: tone on tone, it barely separates from its ground); 120 colours make 80% of its drawn pixels.
-- Against the page: the frame's ground #cdd3cb on #342424: 9.65:1.
 - Ask: material, size, edges, sharp, contrast, consistency, compare.
 
 ## 390
@@ -138,8 +97,8 @@ Across the 4 visuals at 390: frame radii 0px; svg stroke widths none.
 ## Sections at 1440
 
 - S1: `section#top`, 1440×804 px (0.89 screens)
-- S2: `section#prestations`, 1440×850 px (0.94 screens)
-- S3: `section#approche`, 1440×3743 px (4.16 screens), cut at three screens in the sheet
+- S2: `section#prestations`, 1440×2250 px (2.5 screens)
+- S3: `section#approche`, 1440×2473 px (2.75 screens)
 - S4: `section#inspirations`, 1440×787 px (0.87 screens)
 - S5: `section#philosophie`, 1440×264 px (0.29 screens)
 - S6: `section#contact`, 1440×414 px (0.46 screens)

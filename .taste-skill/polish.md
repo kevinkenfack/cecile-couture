@@ -38,3 +38,16 @@ Notes: .taste-skill/inspect/inspect.md
 - strip 7, the hand-over into the menu: the room photograph's foot cut where the next heading starts, so one picture at a time -->
 
 - S2 / bandeau : supprimé les 32 px de retrait latéral des prestations, pour les aligner sur la marque et les autres titres.
+
+## Round 3, 2026-12-27T08:45:15Z
+
+Page: http://localhost:8080/
+Fingerprint: 4db13c8c415ed1c0
+Sheets: .taste-skill/inspect/visuals-1440.jpg, .taste-skill/inspect/visuals-390.jpg, .taste-skill/inspect/sections-1440.jpg, .taste-skill/inspect/moments-1440.jpg, .taste-skill/inspect/strip-1440.jpg
+Crops: d01.png, d02.png, m01.png, m02.png, m03.png, m04.png
+Notes: .taste-skill/inspect/inspect.md
+
+**Changed**
+<!-- one line per visual you changed after looking, for example:
+- D3, the incident timeline: nine events in two lanes, the failed request selected in the accent
+- strip 7, the hand-over into the menu: the room photograph's foot cut where the next heading starts, so one picture at a time -->

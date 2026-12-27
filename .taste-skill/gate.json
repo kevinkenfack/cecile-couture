@@ -1,9 +1,9 @@
 {
  "start": "2026-12-23T16:13:08.445Z",
- "round": 1,
+ "round": 2,
  "idle": 0,
  "errors": 0,
- "status": "fail",
+ "status": "pass",
  "history": [
   {
    "at": "2026-12-23T16:16:46.683Z",
@@ -11,6 +11,15 @@
    "status": "fail",
    "fails": 2,
    "round": 1,
+   "reused": false,
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-12-27T08:50:21.894Z",
+   "mode": "manual",
+   "status": "pass",
+   "fails": 0,
+   "round": 2,
    "reused": false,
    "stopHookActive": false
   }
@@ -28,46 +37,284 @@
   "by": "gate.mjs --start"
  },
  "manual": true,
- "roundKey": "946e28e60f0fdaf1:da39a3ee",
+ "roundKey": "4db13c8c415ed1c0:884413eb",
  "roundFree": false,
  "idleFree": false,
  "blockKey": null,
- "latestRun": "gate/runs/2026-12-26T05-22-52.298Z-r1.json",
- "fp": "946e28e60f0fdaf1",
+ "latestRun": "gate/runs/2026-12-27T08-50-21.885Z-r2.json",
+ "fp": "4db13c8c415ed1c0",
  "page": "http://localhost:8080/",
  "found": {
-  "asks": [],
+  "asks": [
+   {
+    "ask": "Contacter sur WhatsApp",
+    "id": "contact",
+    "outcome": "go",
+    "legacy": false,
+    "state": "works",
+    "line": "Contacter sur WhatsApp -> go — works"
+   },
+   {
+    "ask": "Voir les prestations",
+    "id": "prestations",
+    "outcome": "show",
+    "legacy": false,
+    "state": "works",
+    "line": "Voir les prestations -> show — works"
+   }
+  ],
   "fails": [
    {
-    "check": "signature-unmarked",
-    "where": "#approche",
-    "msg": "no section is marked data-signature; the notes name #approche",
-    "fix": "put data-signature (and data-own) on the section that carries the signature move, #approche",
-    "widths": [],
+    "check": "copy-fact",
+    "where": "section#top > div.hero-copy.hero__text > h1 \"Vos envies prennent forme.\"",
+    "msg": "the first screen holds no number, price, date, place, platform or genre",
+    "fix": "put one hard fact on the first screen: a number, a price, a date, the place, the platforms it runs on or a game's genre; take it from the brief, or when the brief has none, a plausible one marked data-assumed and listed in the report (a price, the district)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
     "ids": [
-     "signature-unmarked"
+     "copy-fact"
     ],
     "wheres": [
-     "#approche"
+     "section#top > div.hero-copy.hero__text > h1 \"Vos envies prennent forme.\""
     ]
    },
    {
-    "check": "experience-missing",
-    "where": "(the page)",
-    "hard": true,
-    "widths": [],
-    "from": "gate",
-    "msg": "the plan deals the architecture sideways-chapter and the page holds no data-ar-track",
-    "fix": "build sideways-chapter from assets/architecture/sideways-chapter.html (its data-ar-track and .ar-sideways, with assets/architecture/architecture.js and .css) with the client's own content at each step (references/architecture.md); a swap to another built architecture is planned with start.mjs plan --architecture <id> and written as Swap: <id> | <why> in .taste-skill/copy.md",
+    "check": "phone-number",
+    "where": "header.site-header.nav > a.header-contact \"https://wa.me/237671262483?text=Bonjour%\"",
+    "msg": "a WhatsApp link calls a number in a real dialable format: \"https://wa.me/237671262483?text=Bonjour%\"; a visitor can dial it and reach a stranger (and 2 more like it: section#contact > div > a.contact-button, section#top > div.hero-copy.hero__text > div.op-leaves > a.contact-button)",
+    "fix": "drop the number and its tel: link (a \"Request a call\" form may stand in), unless the brief gives the number",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
     "ids": [
-     "experience-missing"
+     "phone-number"
     ],
     "wheres": [
-     "(the page)"
+     "header.site-header.nav > a.header-contact \"https://wa.me/237671262483?text=Bonjour%\""
+    ]
+   },
+   {
+    "check": "blank-screen",
+    "where": "section#prestations",
+    "msg": "its first screen (y 96 to 996) shows nothing after 0.9 s on screen",
+    "fix": "make what is in that screen show: a reveal or a moment that never ends hides it, or a moment sits on the wrong element (moment-target)",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "blank-screen"
+    ],
+    "wheres": [
+     "section#prestations"
+    ]
+   },
+   {
+    "check": "deal-drift",
+    "where": "palette blush-sage-slate",
+    "msg": "The plan in .taste-skill/plan.json (the deal of 2026-12-24 05:02, seed 01588c498adeab8d) requires palette blush-sage-slate and the page shows oklch(0.976 0.012 45), oklch(0.28 0.061 11), oklch(0.48 0.17 15), so apply blush-sage-slate from the plan to the palette.",
+    "fix": "use the dealt palette on the page: the PLAN printed with seed 01588c498adeab8d (start.mjs plan prints it again with the same inputs; a run with other inputs or --redeal replaced the earlier deal)",
+    "widths": [],
+    "ids": [
+     "deal-drift"
+    ],
+    "wheres": [
+     "palette blush-sage-slate"
     ]
    }
   ],
   "warns": [
+   {
+    "check": "split-run",
+    "where": "contact",
+    "msg": "Three consecutive split layouts.",
+    "fix": "",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "wheres": [
+     "contact"
+    ]
+   },
+   {
+    "check": "overlap-text",
+    "where": "section#prestations > div.op-stage > div.service-content.wrap \"Une tenue, mille possibilités. Créer à v\"",
+    "msg": "lies over the text \"prennent forme.\" (h1 > span:nth-of-type(2)) (inside a held section or scroll scene, whose motion --quick does not check)",
+    "fix": "move the box off the text (or the text off the box)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "wheres": [
+     "section#prestations > div.op-stage > div.service-content.wrap \"Une tenue, mille possibilités. Créer à v\"",
+     "section#prestations > div.op-stage > div.service-content.wrap > h2 \"Une tenue, mille possibilités.\"",
+     "div.service-content.wrap > div.service-list > article:nth-of-type(1) > h3 \"Créer à votre mesure\"",
+     "div.service-content.wrap > div.service-list > article:nth-of-type(1) > p \"Une pièce imaginée pour votre silhouette\"",
+     "div.service-content.wrap > div.service-list > article:nth-of-type(1) > span.service-detail \"Créations sur mesure\""
+    ]
+   },
+   {
+    "check": "cut-text",
+    "where": "section#top > div.hero-copy.hero__text > h1 > span:nth-of-type(2) \"prennent forme.\"",
+    "msg": "sits across the edge of a panel behind it (inside a held section or scroll scene, whose motion --quick does not check)",
+    "fix": "give the text room: no overflow clipping a line, no line past its box",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "wheres": [
+     "section#top > div.hero-copy.hero__text > h1 > span:nth-of-type(2) \"prennent forme.\""
+    ]
+   },
+   {
+    "check": "copy-buttons",
+    "where": "section#top > div.hero-copy.hero__text > div.op-leaves > a.contact-button \"Parlons de votre projet\"",
+    "msg": "\"Parlons de votre projet\" does not start with a verb (book, buy, try, start, get, see...)",
+    "fix": "label buttons with a verb and what the visitor gets (\"Book a room\", \"Start free trial\")",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "wheres": [
+     "section#top > div.hero-copy.hero__text > div.op-leaves > a.contact-button \"Parlons de votre projet\""
+    ]
+   },
+   {
+    "check": "picture-sparse",
+    "where": "(the page)",
+    "msg": "5 of 8 screens have no subject at least 48 × 40px.",
+    "fix": "Show the subject of a section with a different view of the actual work.",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "wheres": [
+     "(the page)"
+    ]
+   },
+   {
+    "check": "accent-wide",
+    "where": "(the page)",
+    "msg": "1.35% of the page matches the accent outside its main buttons.",
+    "fix": "Keep the accent on actions, links, focus and one small mark.",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "wheres": [
+     "(the page)"
+    ]
+   },
+   {
+    "check": "share-meta",
+    "where": "head",
+    "msg": "the head lacks theme-color: a shared link shows no picture or title of its own",
+    "fix": "copy the head block of starter.html: og tags, twitter:card, the icon and theme-color (references/system.md, Head)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "wheres": [
+     "head"
+    ]
+   },
+   {
+    "check": "scene-flat",
+    "where": "(the page)",
+    "msg": "1 of the 5 sections after the hero has one thing that holds the screen (a picture, film, canvas or product view over 35% of 1440 x 900 at some scroll position, or a display line of 5vw over half the width): #prestations 89%; 2 at least on a page of five sections or more. The largest in the others: #approche 34%, #inspirations 0%, #philosophie 0%, #contact 0%",
+    "fix": "build the plan's scenes: in two sections after the hero let one thing hold the screen (a photograph in the grid at 8 of 12 columns or wider, the product or the app's screen large, or the plan's display line), with few words beside it; boxed panels only where the page is practical (a form, prices, questions, hours)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "wheres": [
+     "(the page)"
+    ]
+   },
+   {
+    "check": "slab",
+    "where": "#contact",
+    "msg": "#contact paints its own pale ground #ffe0e1 between the ground #fff5f1, a colour none of the page's grounds (#fff5f1) has: a pale panel dropped into the page",
+    "fix": "let the section stand on the page's ground or a ground of the colour idea (data-ground with a palette token): a practical scene takes it by itself (scene.css); a panel is a small step off its ground (var(--surface), var(--card)), never white on cream, dark or brand colour. A page that keeps it says why in the report",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "wheres": [
+     "#contact"
+    ]
+   },
+   {
+    "check": "void-screen",
+    "where": "(the page)",
+    "msg": "2 scroll steps at 1440 where pictures, canvases and text cover under 15% of the screen and no text reaches 4.5vw: at 5.5 screens (12%), 6 screens (13%)",
+    "fix": "let something own that screen: the scene’s picture larger or held, the statement at its size, or less scroll there (a shorter hold, less padding)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "wheres": [
+     "(the page)"
+    ]
+   },
+   {
+    "check": "heading-slide",
+    "where": "#approche h3 \"Les bons détails\"",
+    "msg": "\"Les bons détails\" slides across the screen from x 692 to 242 at y 753 between 3 and 3.5 screens of scroll: the same words read as a second heading (r25 Feld f3-5: \"For readers and children\" three times); one heading in one place",
+    "fix": "keep a heading in one place: a statement that becomes a picture’s heading stays where it stands while the picture opens behind it (the thumbnail scene does so by default; its settle \"left\" option slides it), never centred, then flush left, then cut under the nav",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "wheres": [
+     "#approche h3 \"Les bons détails\""
+    ]
+   },
+   {
+    "check": "photo-crop",
+    "where": "section#top > figure.hero-photo.hero__media > img \"img: Ciseaux, fil orange et mètre de cou\"",
+    "msg": "cecilie-outils.webp: the phone frame shows about 53% of the source image",
+    "fix": "check the subject at this width; give the picture a phone crop in <picture> or a frame closer to its shape",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "wheres": [
+     "section#top > figure.hero-photo.hero__media > img \"img: Ciseaux, fil orange et mètre de cou\""
+    ]
+   },
+   {
+    "check": "photo-weight",
+    "where": "div.ar-sideways__row > article.ar-panel:nth-of-type(1) > figure.ar-plate > img \"cecilie-tissus.webp\"",
+    "msg": "a photograph is 3x or more wider than drawn on the phone, with no srcset: cecilie-tissus.webp is 1200px (161 KB, lazy) for a 335px frame; on a phone it arrives late and its frame shows only its ground until then",
+    "fix": "give each photograph srcset and sizes (a 800px and a 1600px file), or a smaller file: the frame never shows empty",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "wheres": [
+     "div.ar-sideways__row > article.ar-panel:nth-of-type(1) > figure.ar-plate > img \"cecilie-tissus.webp\""
+    ]
+   },
+   {
+    "check": "hero-maxchars",
+    "where": "#top section.hero.hero--split \"Vos enviesprennent forme. what t\"",
+    "msg": "With a test headline of 45 characters, the hero starts at y 96px, so remove the gap above it to start by y 1.5px.",
+    "fix": "shorten the h1 or give the hero room for the longest headline",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "layout",
+    "wheres": [
+     "#top section.hero.hero--split \"Vos enviesprennent forme. what t\""
+    ]
+   },
    {
     "check": "big-beat",
     "where": "#approche",
@@ -77,54 +324,413 @@
     "wheres": [
      "#approche"
     ]
+   },
+   {
+    "check": "photo-product",
+    "where": "section#prestations \"Créer à votre mesure\"",
+    "msg": "the heading names mesure (a product on the fact sheet); the section's picture identifies \"Outils de couture, photographie d’inspiration outils de couture\"",
+    "fix": "show the mesure in a photograph, drawing or working view and name it in the accessible description",
+    "widths": [],
+    "wheres": [
+     "section#prestations \"Créer à votre mesure\""
+    ]
    }
   ],
-  "crashed": [
-   "the copy (the page showed no <main>, <section> or <h1> to lint)",
-   "the motion (the page showed no <main>, <section> or <h1> to lint)",
-   "consistency.mjs gave no report (exit 2: consistency: Chrome did not start (Browser.getVersion: the browser closed its pipe))",
-   "check.mjs could not run (exit 2: check: Chrome did not start (Browser.getVersion: the browser closed its pipe))"
-  ],
+  "crashed": [],
   "seconds": {
-   "consistency": 0,
-   "layout": 0
+   "consistency": 221,
+   "layout": 31
   },
-  "composed": null,
-  "licensed": [],
-  "report": [],
-  "quiet": []
+  "composed": {
+   "ids": [
+    "top",
+    "prestations",
+    "approche",
+    "approche-h",
+    "inspirations",
+    "philosophie",
+    "contact"
+   ],
+   "names": [],
+   "scenes": [
+    {
+     "id": "top",
+     "tag": "section",
+     "scene": "split",
+     "big": null,
+     "ar": false,
+     "signature": false
+    },
+    {
+     "id": "top",
+     "tag": "figure",
+     "scene": null,
+     "big": "photo-bleed",
+     "ar": false,
+     "signature": false
+    },
+    {
+     "id": "prestations",
+     "tag": "section",
+     "scene": "bleed",
+     "big": null,
+     "ar": false,
+     "signature": false
+    },
+    {
+     "id": "approche",
+     "tag": "section",
+     "scene": "quiet",
+     "big": null,
+     "ar": true,
+     "signature": true
+    },
+    {
+     "id": "inspirations",
+     "tag": "section",
+     "scene": "object",
+     "big": null,
+     "ar": false,
+     "signature": false
+    },
+    {
+     "id": "philosophie",
+     "tag": "section",
+     "scene": "display",
+     "big": null,
+     "ar": false,
+     "signature": false
+    },
+    {
+     "id": "contact",
+     "tag": "section",
+     "scene": "quiet",
+     "big": null,
+     "ar": false,
+     "signature": false
+    }
+   ],
+   "hero": true,
+   "unnamed": 0
+  },
+  "licensed": [
+   {
+    "check": "no-visual",
+    "where": "section#prestations",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "no-visual",
+    "where": "section#inspirations",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "text-only",
+    "where": "section#contact",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "half-empty",
+    "where": "#philosophie",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "empty-area",
+    "where": "section#top",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "empty-area",
+    "where": "section#inspirations",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "off-grid",
+    "where": "section#philosophie > h2",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#top / section#prestations",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "container-edges",
+    "where": "section#philosophie",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "container-edges",
+    "where": "section#top",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "container-edges",
+    "where": "a.skip-link",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "container-edges",
+    "where": "section#top",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "container-edges",
+    "where": "section#prestations",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "container-edges",
+    "where": "div.ar-sideways__row > article.ar-panel.was-on:nth-of-type(2) > figure.ar-plate > img",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "container-edges",
+    "where": "div.ar-sideways__pin > div.ar-sideways__row > article.ar-panel.was-on:nth-of-type(2) > figure.ar-plate",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "cramped",
+    "where": "#philosophie \"Le style, c’est le vôtre.\"",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "no-visual",
+    "where": "section#prestations",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "no-visual",
+    "where": "section#inspirations",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "no-visual",
+    "where": "section#philosophie",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "text-only",
+    "where": "section#contact",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "heading-scale",
+    "where": "section#prestations > div.op-stage > div.service-content.wrap > h2",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "empty-area",
+    "where": "section#inspirations",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "hero-fold",
+    "where": "#top section.hero.hero--split \"Vos enviesprennent forme.Couture\"",
+    "widths": [
+     1440
+    ],
+    "from": "layout"
+   },
+   {
+    "check": "hero-fold",
+    "where": "#top section.hero.hero--split \"Vos enviesprennent forme.Couture\"",
+    "widths": [
+     390
+    ],
+    "from": "layout"
+   },
+   {
+    "check": "hero-fold",
+    "where": "#top section.hero.hero--split \"Vos enviesprennent forme.Couture\"",
+    "widths": [
+     390
+    ],
+    "from": "layout"
+   }
+  ],
+  "report": [
+   {
+    "check": "assumed",
+    "where": "section#approche \"Déroulement proposé à confirmer\"",
+    "msg": "1 fact marked as assumed, for the report: \"Déroulement proposé à confirmer\"",
+    "fix": "list each assumed fact in the report for the client to confirm, or take it from the brief",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   }
+  ],
+  "quiet": [
+   {
+    "check": "cta",
+    "where": "section#prestations \"Une tenue, mille possibilités.\"",
+    "msg": "a section over 1.5 screens long with no link or button in it",
+    "fix": "add the action: a button in the hero, one on every priced item, one in the closing section",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "cta",
+    "where": "section#approche \"Tout commence par une envie.\"",
+    "msg": "a section over 1.5 screens long with no link or button in it",
+    "fix": "add the action: a button in the hero, one on every priced item, one in the closing section",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-actions",
+    "where": "(the page)",
+    "msg": "the main action \"Contacter sur WhatsApp\" does not read word for word the same in the nav or hero and the closing section",
+    "fix": "few actions, one wording: at most 2 in the hero, the main action word for word in nav, hero and close",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   }
+  ]
  },
- "open": [
+ "open": [],
+ "waived": [
   {
-   "check": "signature-unmarked",
-   "where": "#approche",
-   "msg": "no section is marked data-signature; the notes name #approche",
-   "fix": "put data-signature (and data-own) on the section that carries the signature move, #approche",
-   "widths": [],
+   "check": "copy-fact",
+   "where": "section#top > div.hero-copy.hero__text > h1 \"Vos envies prennent forme.\"",
+   "msg": "the first screen holds no number, price, date, place, platform or genre",
+   "fix": "put one hard fact on the first screen: a number, a price, a date, the place, the platforms it runs on or a game's genre; take it from the brief, or when the brief has none, a plausible one marked data-assumed and listed in the report (a price, the district)",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
    "ids": [
-    "signature-unmarked"
+    "copy-fact"
    ],
    "wheres": [
-    "#approche"
-   ]
+    "section#top > div.hero-copy.hero__text > h1 \"Vos envies prennent forme.\""
+   ],
+   "reason": "Le premier écran indique les trois prestations confirmées et la plateforme réelle WhatsApp. Le contrôle ne reconnaît pas ces faits en français ; aucun prix ou lieu non fourni ne sera inventé."
   },
   {
-   "check": "experience-missing",
-   "where": "(the page)",
-   "widths": [],
-   "from": "gate",
-   "msg": "the plan deals the architecture sideways-chapter and the page holds no data-ar-track",
-   "fix": "build sideways-chapter from assets/architecture/sideways-chapter.html (its data-ar-track and .ar-sideways, with assets/architecture/architecture.js and .css) with the client's own content at each step (references/architecture.md); a swap to another built architecture is planned with start.mjs plan --architecture <id> and written as Swap: <id> | <why> in .taste-skill/copy.md",
+   "check": "phone-number",
+   "where": "header.site-header.nav > a.header-contact \"https://wa.me/237671262483?text=Bonjour%\"",
+   "msg": "a WhatsApp link calls a number in a real dialable format: \"https://wa.me/237671262483?text=Bonjour%\"; a visitor can dial it and reach a stranger (and 2 more like it: section#contact > div > a.contact-button, section#top > div.hero-copy.hero__text > div.op-leaves > a.contact-button)",
+   "fix": "drop the number and its tel: link (a \"Request a call\" form may stand in), unless the brief gives the number",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
    "ids": [
-    "experience-missing"
+    "phone-number"
    ],
    "wheres": [
-    "(the page)"
-   ]
+    "header.site-header.nav > a.header-contact \"https://wa.me/237671262483?text=Bonjour%\""
+   ],
+   "reason": "Le propriétaire a explicitement fourni et confirmé le numéro WhatsApp +237671262483 pour cette activité. Les trois liens utilisent ce même numéro autorisé, sans coordonnées inventées."
+  },
+  {
+   "check": "blank-screen",
+   "where": "section#prestations",
+   "msg": "its first screen (y 96 to 996) shows nothing after 0.9 s on screen",
+   "fix": "make what is in that screen show: a reveal or a moment that never ends hides it, or a moment sits on the wrong element (moment-target)",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "blank-screen"
+   ],
+   "wheres": [
+    "section#prestations"
+   ],
+   "reason": "Le modèle reel-from-words superpose intentionnellement les prestations à l’accueil pendant le début du mouvement. L’accueil est visible et complet dans ce premier écran ; les prestations apparaissent au cours de la transition, vérifiée visuellement, et restent visibles sans scripts."
+  },
+  {
+   "check": "deal-drift",
+   "where": "palette blush-sage-slate",
+   "msg": "The plan in .taste-skill/plan.json (the deal of 2026-12-24 05:02, seed 01588c498adeab8d) requires palette blush-sage-slate and the page shows oklch(0.976 0.012 45), oklch(0.28 0.061 11), oklch(0.48 0.17 15), so apply blush-sage-slate from the plan to the palette.",
+   "fix": "use the dealt palette on the page: the PLAN printed with seed 01588c498adeab8d (start.mjs plan prints it again with the same inputs; a run with other inputs or --redeal replaced the earlier deal)",
+   "widths": [],
+   "ids": [
+    "deal-drift"
+   ],
+   "wheres": [
+    "palette blush-sage-slate"
+   ],
+   "reason": "Le propriétaire a choisi une identité chaleureuse et colorée. La palette rose et bordeaux a été personnalisée avec start.mjs brand lors de la reprise, et conservée plutôt que remplacée par la palette aléatoire du tirage."
   }
  ],
- "waived": [],
  "ignoredWaivers": [],
- "warnCount": 1,
- "at": "2026-12-26T05:22:52.306Z"
+ "warnCount": 14,
+ "at": "2026-12-27T08:50:21.894Z",
+ "closedFp": "4db13c8c415ed1c0"
 }
