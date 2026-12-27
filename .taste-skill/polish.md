@@ -36,3 +36,5 @@ Notes: .taste-skill/inspect/inspect.md
 <!-- one line per visual you changed after looking, for example:
 - D3, the incident timeline: nine events in two lanes, the failed request selected in the accent
 - strip 7, the hand-over into the menu: the room photograph's foot cut where the next heading starts, so one picture at a time -->
+
+- S2 / bandeau : supprimé les 32 px de retrait latéral des prestations, pour les aligner sur la marque et les autres titres.

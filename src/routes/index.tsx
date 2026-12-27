@@ -5,8 +5,10 @@ import outils from '@/assets/cecilie-outils.asset.json';
 import tissus from '@/assets/cecilie-tissus.asset.json';
 import fils from '@/assets/cecilie-fils.asset.json';
 import machine from '@/assets/cecilie-machine.asset.json';
+import partage from '@/assets/cecile-partage.asset.json';
 
 const whatsapp = 'https://wa.me/237671262483?text=' + encodeURIComponent('Bonjour Cecile, je souhaite discuter de mon projet de couture.');
+const shareImage = new URL(partage.url, 'https://cecile-couture.lovable.app').href;
 const description = 'Créations sur mesure, retouches et tenues de cérémonie avec Cecile Couture. Parlons de votre projet sur WhatsApp.';
 export const Route = createFileRoute('/')({
   head: () => ({ meta: [
@@ -16,6 +18,13 @@ export const Route = createFileRoute('/')({
     { property: 'og:description', content: description },
     { property: 'og:type', content: 'website' },
     { name: 'twitter:card', content: 'summary_large_image' },
+    { property: 'og:image', content: shareImage },
+    { property: 'og:image:width', content: '1200' },
+    { property: 'og:image:height', content: '630' },
+    { property: 'og:image:type', content: 'image/jpeg' },
+    { property: 'og:image:alt', content: 'Cecile Couture — Vos envies prennent forme. Tissus roses et bordeaux, fil et aiguille.' },
+    { name: 'twitter:image', content: shareImage },
+    { name: 'twitter:image:alt', content: 'Cecile Couture — Vos envies prennent forme.' },
     { name: 'page-type', content: 'service' },
     { name: 'site-kind', content: 'other' },
   ] }),

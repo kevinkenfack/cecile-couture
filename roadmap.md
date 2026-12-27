@@ -8,6 +8,7 @@
 - [x] Intégrer la séquence sideways-chapter et les mouvements du guide.
 - [ ] Effectuer les contrôles, les deux tours de finition et obtenir GATE: PASS.
 - [ ] Fournir le rapport final avec les limites et les éléments à confirmer.
+- [x] Générer une image de partage et l’associer à l’accueil.
 
 - [x] Supprimer les composants shadcn et les dépendances inutilisées, puis vérifier le site.
 

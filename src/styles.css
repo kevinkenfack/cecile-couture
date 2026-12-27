@@ -337,7 +337,7 @@ html:not(.op-on) .services .service-content { opacity: 1; }
 @media (min-width: 768px) { .ar-on .ar-panel__text { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; } }
 
 /* Keep opening words readable over the expanding photograph. */
-.services .service-content { background: var(--background); padding: 32px; box-sizing: border-box; }
+.services .service-content { background: var(--background); padding: 32px 0; box-sizing: border-box; }
 .services .op-full::after { background: none; }
 [data-ground="inverse"] :focus-visible, .site-footer :focus-visible { outline-color: var(--background); }
 .wordmark, .site-footer > a { min-height: 44px; align-items: center; }
