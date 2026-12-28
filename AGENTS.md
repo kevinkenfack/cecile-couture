@@ -34,4 +34,5 @@ use the editor.
 - Use TanStack Start and the existing file-based router for this website; preserve server rendering and the platform deployment pipeline.
 - Keep site colors and typography as semantic tokens in src/styles.css so the visual identity remains consistent.
 - Store app imagery as Lovable CDN asset pointers, not binary files in the repository, to keep source control lightweight.
+- Keep the main TanStack app unchanged for Lovable; generate the standalone `statique/` distribution with `bun run export:statique` while the preview runs. Local images and fonts in that export are intentional so static hosting needs no CDN proxy or server.
 - Keep this landing page free of shadcn components and unused dependencies; use its existing native controls and CSS to avoid restoring the removed UI scaffold.

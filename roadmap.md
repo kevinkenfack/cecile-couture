@@ -13,3 +13,5 @@
 - [x] Supprimer les composants shadcn et les dépendances inutilisées, puis vérifier le site.
 
 - [x] Corriger le nom en Cecile Couture dans les textes visibles, les titres et le message WhatsApp.
+- [x] Générer le dossier statique autonome avec les deux pages, les images, les polices et les animations.
+- [x] Vérifier l’export sans serveur applicatif et fournir les réglages Vercel dans statique/README.txt.
