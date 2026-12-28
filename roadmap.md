@@ -15,3 +15,5 @@
 - [x] Corriger le nom en Cecile Couture dans les textes visibles, les titres et le message WhatsApp.
 - [x] Générer le dossier statique autonome avec les deux pages, les images, les polices et les animations.
 - [x] Vérifier l’export sans serveur applicatif et fournir les réglages Vercel dans statique/README.txt.
+- [x] Remonter le point des deux logos et actualiser l’export statique.
+- [x] Vérifier l’image de partage personnalisée : balises OG/Twitter et JPEG local de l’export corrects ; publication publique encore antérieure à la création de l’image.

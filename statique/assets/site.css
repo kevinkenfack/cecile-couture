@@ -467,6 +467,7 @@ figure, h1, h2, h3, p {
   font-size: 35px;
   line-height: 0;
   margin-left: -5px;
+  transform: translateY(-5px);
 }
 .desktop-nav {
   display: flex;

@@ -183,7 +183,7 @@ figure, h1, h2, h3, p { margin: 0; }
 .site-header { max-width: 1440px; margin: auto; height: 96px; padding: 0 6%; display: flex; align-items: center; justify-content: space-between; gap: 24px; position: relative; z-index: 6; }
 .wordmark { display: inline-flex; align-items: baseline; gap: 5px; font-size: 26px; font-weight: 600; letter-spacing: -1px; white-space: nowrap; }
 .wordmark > span:first-child { font-weight: 400; }
-.brand-dot { color: var(--highlight); font-size: 35px; line-height: 0; margin-left: -5px; }
+.brand-dot { color: var(--highlight); font-size: 35px; line-height: 0; margin-left: -5px; transform: translateY(-5px); }
 .desktop-nav { display: flex; gap: 30px; font-size: 16px; }
 .desktop-nav a, .quiet-link, .header-contact { transition: color 180ms; padding-block: 12px; }
 .desktop-nav a:hover, .quiet-link:hover { color: var(--primary); }
