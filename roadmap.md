@@ -17,3 +17,4 @@
 - [x] Vérifier l’export sans serveur applicatif et fournir les réglages Vercel dans statique/README.txt.
 - [x] Remonter le point des deux logos et actualiser l’export statique.
 - [x] Vérifier l’image de partage personnalisée : balises OG/Twitter et JPEG local de l’export corrects ; publication publique encore antérieure à la création de l’image.
+- [x] Régénérer l’export avec l’adresse complète de l’image de partage sur cecile-couture.vercel.app et vérifier les balises OG/Twitter.

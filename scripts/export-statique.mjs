@@ -5,7 +5,7 @@ import path from 'node:path';
 
 const origin = process.env.EXPORT_ORIGIN || 'http://localhost:8080';
 const output = path.resolve('statique');
-const siteUrl = process.env.SITE_URL?.replace(/\/$/, '');
+const siteUrl = (process.env.SITE_URL || 'https://cecile-couture.vercel.app').replace(/\/$/, '');
 const assetMap = new Map();
 async function download(url, destination) {
   const response = await fetch(url);
